@@ -140,6 +140,11 @@
             }
         }
     </style>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <meta name="theme-color" content="#ff7a21">
+    <meta name="description" content="Answers about timelines, domain and hosting, changes, support and how we work when building your website.">
+    <link rel="stylesheet" href="assets/aura.css">
+    <script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__auraOK)document.documentElement.classList.add('aura-fallback')},3500);</script>
 </head>
 <body class="bg-background text-on-background font-body-md antialiased selection:bg-primary-container selection:text-on-primary-container">
 <!-- TopNavBar -->
@@ -416,10 +421,27 @@
     </section>
 </main>
 <!-- Footer -->
-<footer class="w-full py-12 bg-slate-50 border-t border-slate-200 mt-auto">
-    <div class="max-w-7xl mx-auto px-8 flex justify-center items-center">
-    </div>
-</footer>
+<footer class="aura-footer w-full mt-auto">
+        <div class="aura-footer-inner">
+            <div>
+                <a href="index-en.html" aria-label="GabuMza Web Studio"><img src="logo.png" alt="GabuMza Web Studio" loading="lazy" decoding="async"></a>
+                <p>We build websites for businesses and personal brands.</p>
+            </div>
+            <nav aria-label="Footer">
+            <a href="index-en.html">Home</a>
+            <a href="servicios-en.html">Services</a>
+            <a href="designs-en.html">Designs</a>
+            <a href="preguntas-frecuentes-en.html">Q&amp;A</a>
+            <a href="contact-en.html">Contact</a>
+            </nav>
+            <button type="button" onclick="window.open('https://wa.me/50763160922?text=Hi%2C%20I%20found%20your%20agency%20and%20I%27d%20like%20a%20professional%20website%20for%20my%20business.', '_blank')"
+                class="inline-flex items-center gap-2 rounded-full bg-[#25D366] px-6 py-3 text-sm font-bold text-white transition hover:bg-[#20b858] active:scale-95">
+                <svg class="h-4 w-4" viewBox="0 0 32 32" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M16.001 3.999c-6.627 0-12 5.373-12 12 0 2.115.555 4.124 1.53 5.857L3.5 28.5l6.727-2.043c1.635.888 3.466 1.403 5.426 1.403 6.627 0 12-5.373 12-12s-5.373-12-12-12zm6.235 16.62c-.237.665-1.437 1.233-2.416 1.369-.657.099-1.442.203-2.083-.098-.265-.128-.516-.571-.537-1.084-.022-.511.037-.995.29-1.215.15-.139.314-.371.342-.507.03-.135.317-.934-.025-1.047-.342-.113-.888.402-1.103.757-.215.354-1.384 2.015-1.468 2.05-.084.033-.567-.334-.489-.666.076-.332-.575-.162-.7-.245-.128-.082-.19-.271-.134-.415.248-.594 1.45-1.417 1.65-2.181.2-.763.547-1.4.466-1.874-.08-.474-2.261-1.761-3.643-1.761-1.208 0-2.593-.395-3.498 1.21-.924 1.631-1.726 3.614-1.726 5.224 0 2.268 1.257 3.875 2.371 3.875 1.192 0 2.067-.877 5.086-.811 2.474.047 4.252 3.087 3.45 3.535z"/></svg>
+                <span>Message us on WhatsApp</span>
+            </button>
+            <small>© 2026 GabuMza Web Studio. All rights reserved.</small>
+        </div>
+    </footer>
 <!-- Accordion Script -->
 <script>
     function toggleAccordion(button) {
@@ -443,5 +465,6 @@
         }
     }
 </script>
+    <script src="assets/aura.js"></script>
 </body>
 </html>
