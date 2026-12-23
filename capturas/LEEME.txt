@@ -1,0 +1,16 @@
+Capturas de la sección «Páginas realizadas» (designs.html y designs-en.html)
+
+Archivos que usa la sección:
+
+  medianet-inicio.webp     escritorio, parte superior de la landing   (ya está)
+  medianet-movil.webp      celular, parte superior                     (ya está)
+  medianet-completa.webp   OPCIONAL: la landing entera de arriba abajo
+
+Si agregas medianet-completa.webp, la sección muestra una pestaña extra «Página completa» que se
+recorre sola al pasar el cursor. Para que aparezca, hay que volver a generar las páginas con el
+parche; si no, dime y lo activo yo.
+
+Para actualizar las capturas cuando la landing cambie:
+  pip install playwright pillow
+  playwright install chromium
+  python herramientas/capturar-medianet.py
