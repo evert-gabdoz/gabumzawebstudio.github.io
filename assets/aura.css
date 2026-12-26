@@ -437,36 +437,55 @@ html.aura-fallback [data-aura] { opacity: 1 !important; transform: none !importa
 .pr-stage[data-view="completa"] .pr-hint { opacity: 1; }
 .pr-stage[data-view="completa"].is-touched .pr-hint,
 .pr-stage[data-view="completa"] .pr-browser:hover ~ .pr-hint { opacity: 0; }
+.pr-stage { display: flex; align-items: center; }
+.pr-stage .pr-browser { flex: 1 1 0; min-width: 0; }
 .pr-phone {
-    position: absolute;
-    right: clamp(0.4rem, 2.5vw, 1.6rem);
-    bottom: clamp(0.4rem, 2vw, 1.1rem);
+    position: relative;
     z-index: 5;
-    width: clamp(70px, 17%, 148px);
-    margin: 0;
-    padding: 5px;
-    border-radius: 1.5rem;
-    background: #0f172a;
-    box-shadow: 0 24px 40px -14px rgba(15, 23, 42, 0.6), 0 0 0 1px rgba(255, 255, 255, 0.12) inset;
+    flex: 0 0 clamp(108px, 29%, 196px);
+    margin: 0 0 0 -8%;
     animation: au-bob 7s ease-in-out infinite;
 }
-.pr-phone-screen {
+/* marco: borde metálico, biseles delgados y botones laterales */
+.ph-frame {
+    container-type: inline-size;
     position: relative;
-    aspect-ratio: 399 / 680;
-    overflow: hidden;
-    border-radius: 1.15rem;
-    background:
-        radial-gradient(80% 60% at 20% 0%, rgba(255, 122, 33, 0.5), transparent 70%),
-        #0b1220;
+    padding: 3px;
+    border-radius: 16% / 7.4%;
+    background: linear-gradient(145deg, #9aa1ab, #2b2f36 22%, #14171c 75%, #7d848e);
+    box-shadow: 0 28px 44px -16px rgba(15, 23, 42, 0.65);
 }
-.pr-phone-screen img {
+.ph-frame::before, .ph-frame::after {
+    content: "";
     position: absolute;
-    inset: 0;
-    width: 100%; height: 100%;
-    object-fit: cover;
-    object-position: top center;
+    right: -2px;
+    width: 3px;
+    border-radius: 0 3px 3px 0;
+    background: #6b727c;
 }
-.pr-phone-screen img.is-broken { display: none; }
+.ph-frame::before { top: 17%; height: 11%; }
+.ph-frame::after { top: 31%; height: 7%; }
+.pr-phone-screen {
+    overflow: hidden;
+    border: 2.2cqw solid #05070a;
+    border-radius: 14.6% / 6.8%;
+    background: #101418;
+    color: #e8eaed;
+    line-height: 1;
+}
+.ph-status { position: relative; display: flex; align-items: center; justify-content: space-between; height: 10cqw; padding: 0 7cqw; font-size: 4.4cqw; font-weight: 700; }
+.ph-cam { position: absolute; left: 50%; top: 50%; width: 4.6cqw; height: 4.6cqw; margin: -2.3cqw 0 0 -2.3cqw; border-radius: 50%; background: #000; box-shadow: 0 0 0 0.6cqw #1b2027; }
+.ph-icons { display: flex; align-items: center; gap: 1.4cqw; }
+.ph-icons svg { height: 3.4cqw; width: auto; }
+.ph-url { padding: 1.4cqw 3.4cqw 2.6cqw; }
+.ph-pill { display: flex; align-items: center; gap: 2.6cqw; height: 11cqw; padding: 0 4cqw; border-radius: 99px; background: #2b3035; }
+.ph-pill svg { flex: none; width: 5.2cqw; height: 5.2cqw; }
+.ph-pill .ph-tune { margin-left: 2cqw; }
+.ph-pill span { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; font-size: 5.3cqw; font-weight: 500; }
+.pr-phone-screen img { display: block; width: 100%; height: auto; aspect-ratio: 720 / 1244; object-fit: cover; object-position: top center; }
+.pr-phone-screen img.is-broken { visibility: hidden; }
+.ph-home { display: flex; justify-content: center; align-items: center; height: 6.5cqw; background: #05070a; }
+.ph-home i { width: 34%; height: 1.3cqw; border-radius: 99px; background: #cbd5e1; }
 @keyframes au-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
 .pr-tabs {
     position: absolute;
@@ -630,7 +649,6 @@ main form textarea:focus {
 .aura-footer nav { display: flex; flex-wrap: wrap; gap: 0.6rem 1.5rem; }
 .aura-footer nav a { color: #334155; font-weight: 600; font-size: 0.92rem; text-decoration: none; transition: color 0.25s; }
 .aura-footer nav a:hover { color: var(--au-orange); }
-.aura-footer small { grid-column: 1 / -1; color: #94a3b8; font-size: 0.8rem; }
 
 /* ---------- Accesibilidad de movimiento ---------- */
 @media (prefers-reduced-motion: reduce) {
@@ -806,4 +824,4 @@ main form textarea:focus {
     .dg-dev, .dg-wa::before, .dg-wa::after, .dg-chip, .dg-btn, .dg-btn::after, .dg-cur, .dg-stack i, .dg-scan, .dg-swatch { animation: none !important; }
 }
 
-.pr-stage--single { padding-bottom: clamp(1.4rem, 4vw, 2.4rem); }
+.pr-stage--single { padding-bottom: clamp(0.9rem, 3vw, 2.2rem); }

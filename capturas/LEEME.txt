@@ -3,7 +3,7 @@ Capturas de la sección «Páginas realizadas» (designs.html y designs-en.html)
 Archivos que usa la sección:
 
   medianet-inicio.webp     escritorio, parte superior de la landing   (ya está)
-  medianet-movil.webp      celular, parte superior                     (ya está)
+  medianet-movil.webp      celular, sin la barra del navegador         (ya está; la barra la dibuja la web)
   medianet-completa.webp   OPCIONAL: la landing entera de arriba abajo
 
 Si agregas medianet-completa.webp, la sección muestra una pestaña extra «Página completa» que se
