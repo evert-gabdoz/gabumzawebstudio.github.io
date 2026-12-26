@@ -6,100 +6,8 @@
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
     <title>GabuMza Studio - Digital Agency</title>
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap"
-        rel="stylesheet" />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,FILL@0..1&amp;display=swap"
-        rel="stylesheet" />
-    <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    "colors": {
-                        "on-tertiary": "#ffffff",
-                        "inverse-primary": "#ffb690",
-                        "tertiary": "#505f76",
-                        "surface-dim": "#d8dadc",
-                        "on-secondary-fixed-variant": "#3f465c",
-                        "primary-fixed": "#ffdbca",
-                        "on-error": "#ffffff",
-                        "tertiary-fixed-dim": "#b7c8e1",
-                        "on-surface-variant": "#584237",
-                        "error-container": "#ffdad6",
-                        "on-error-container": "#93000a",
-                        "inverse-on-surface": "#eff1f3",
-                        "on-surface": "#191c1e",
-                        "surface-variant": "#e0e3e5",
-                        "secondary-fixed-dim": "#bec6e0",
-                        "on-secondary-fixed": "#131b2e",
-                        "surface-container-low": "#f2f4f6",
-                        "inverse-surface": "#2d3133",
-                        "outline-variant": "#e0c0b1",
-                        "on-primary-container": "#5f2600",
-                        "surface-tint": "#9d4400",
-                        "secondary": "#565e74",
-                        "surface": "#f7f9fb",
-                        "on-secondary": "#ffffff",
-                        "surface-container-high": "#e6e8ea",
-                        "on-tertiary-container": "#29384d",
-                        "primary-fixed-dim": "#ffb690",
-                        "tertiary-fixed": "#d3e4fe",
-                        "error": "#ba1a1a",
-                        "on-tertiary-fixed-variant": "#38485d",
-                        "on-background": "#191c1e",
-                        "secondary-fixed": "#dae2fd",
-                        "secondary-container": "#dae2fd",
-                        "on-primary-fixed-variant": "#783200",
-                        "surface-bright": "#f7f9fb",
-                        "on-primary": "#ffffff",
-                        "on-secondary-container": "#5c647a",
-                        "outline": "#8c7265",
-                        "tertiary-container": "#92a2ba",
-                        "primary": "#9d4400",
-                        "surface-container-highest": "#e0e3e5",
-                        "on-primary-fixed": "#331100",
-                        "background": "#f7f9fb",
-                        "surface-container-lowest": "#ffffff",
-                        "surface-container": "#eceef0",
-                        "primary-container": "#ff7a21",
-                        "on-tertiary-fixed": "#0b1c30"
-                    },
-                    "borderRadius": {
-                        "DEFAULT": "0.25rem",
-                        "lg": "0.5rem",
-                        "xl": "0.75rem",
-                        "full": "9999px"
-                    },
-                    "spacing": {
-                        "gutter": "24px",
-                        "section-padding": "80px",
-                        "container-max": "1280px",
-                        "stack-sm": "8px",
-                        "stack-md": "16px",
-                        "stack-lg": "32px"
-                    },
-                    "fontFamily": {
-                        "headline-md": ["Manrope"],
-                        "headline-xl": ["Manrope"],
-                        "body-md": ["Manrope"],
-                        "body-lg": ["Manrope"],
-                        "headline-lg": ["Manrope"],
-                        "label-sm": ["Manrope"]
-                    },
-                    "fontSize": {
-                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "700" }],
-                        "headline-xl": ["72px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800" }],
-                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
-                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
-                        "headline-lg": ["48px", { "lineHeight": "1.2", "fontWeight": "700" }],
-                        "label-sm": ["14px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }]
-                    }
-                },
-            },
-        }
-    </script>
+    <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/css/index-en.css">
     <style>
         .material-symbols-outlined {
             font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
@@ -211,7 +119,6 @@
     <meta name="description" content="GabuMza Web Studio builds fast, modern websites designed to turn more visitors into clients. Landing pages and professional websites.">
     <link rel="stylesheet" href="assets/aura.css">
     <link rel="stylesheet" href="assets/aura-hero.css">
-    <script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__auraOK)document.documentElement.classList.add('aura-fallback')},3500);</script>
 </head>
 
 <body class="bg-background font-body-md text-on-background antialiased overflow-x-hidden">
@@ -219,7 +126,7 @@
     <header class="sticky top-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-100 shadow-sm">
         <nav class="flex justify-between items-center max-w-7xl mx-auto px-6 md:px-8 py-4">
             <a href="#" class="flex items-center">
-                <img src="logo_en.png" alt="GabuMza Studio Logo"
+                <img src="logo_en.webp" width="480" height="320" alt="GabuMza Studio Logo"
                     class="h-12 lg:h-[84px] lg:scale-[1.7] origin-left w-auto object-contain transition-all duration-300">
             </a>
             <div class="hidden lg:flex items-center gap-8 font-manrope text-base font-medium">
@@ -261,7 +168,7 @@
     <div id="mobile-menu" class="fixed inset-0 z-50 bg-white/95 backdrop-blur-lg translate-x-full transition-transform duration-300 ease-in-out flex flex-col p-8 lg:hidden overflow-y-auto">
         <div class="flex justify-between items-center mb-12">
             <a href="#" class="flex items-center" onclick="toggleMobileMenu()">
-                <img src="logo_en.png" alt="GabuMza Studio Logo" class="h-12 w-auto object-contain">
+                <img src="logo_en.webp" width="480" height="320" alt="GabuMza Studio Logo" class="h-12 w-auto object-contain">
             </a>
             <button onclick="toggleMobileMenu()" class="text-slate-900 p-2 focus:outline-none">
                 <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -299,10 +206,8 @@
         <section class="max-w-7xl mx-auto px-8 py-20 md:py-32 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <!-- Left Content -->
             <div class="flex flex-col gap-8">
-                <h1 class="font-headline-xl text-headline-xl text-slate-950 max-w-xl">
-                    We build websites that turn visitors into <span
-                        class="text-primary-container">clients.</span>
-                </h1>
+                <h1 class="font-headline-xl text-headline-xl text-slate-950 max-w-xl"> <span class="aw"><span class="awi" style="--i:0">We</span></span> <span class="aw"><span class="awi" style="--i:1">build</span></span> <span class="aw"><span class="awi" style="--i:2">websites</span></span> <span class="aw"><span class="awi" style="--i:3">that</span></span> <span class="aw"><span class="awi" style="--i:4">turn</span></span> <span class="aw"><span class="awi" style="--i:5">visitors</span></span> <span class="aw"><span class="awi" style="--i:6">into</span></span> <span
+                        class="text-primary-container"><span class="aw"><span class="awi aura-grad" style="--i:7">clients.</span></span></span> </h1>
                 <p class="font-body-lg text-body-lg text-secondary max-w-lg">
                     We build fast, modern, and strategic websites for brands that want to stand out online and
                     grow with confidence.
@@ -334,7 +239,7 @@
                 </div>
             </div>
             <!-- Escena animada del hero: una página que se arma sola y convierte una visita en cliente -->
-            <div class="hx-wrap reveal delay-100" id="parallax-scene" aria-hidden="true">
+            <div class="hx-wrap" id="parallax-scene" aria-hidden="true">
                 <div class="hx">
                     <div class="aura-halo"></div>
                     <div class="hx-orbit hx-orbit-a"><i></i></div>
@@ -345,7 +250,7 @@
                             <span class="hx-dots"><i></i><i></i><i></i></span>
                             <span class="hx-url"><b>yourbusiness.com</b></span>
                         </div>
-                        <div class="hx-canvas hx-live">
+                        <div class="hx-canvas">
                             <div class="hx-nav"><span class="hx-logo"></span><i></i><i></i><i></i><u></u></div>
                             <div class="hx-hero">
                                 <div class="hx-copy">
@@ -373,7 +278,7 @@
                         </div>
                     </div>
                     <div class="hx-phone">
-                        <div class="hx-pscreen hx-live">
+                        <div class="hx-pscreen">
                             <span class="hx-notch"></span>
                             <div class="hx-pbar"><span></span><i></i></div>
                             <div class="hx-phero"></div>
@@ -464,7 +369,7 @@
             <!-- Card 3: E-commerce (Disabled) -->
             <div class="bg-slate-50/50 rounded-3xl p-8 border border-slate-200 flex flex-col h-full opacity-75">
                 <div class="mb-6 h-56 flex items-center justify-center rounded-2xl overflow-hidden bg-slate-100/50">
-                    <img src="trabajando_en_ello.jpg" alt="Trabajando en ello" class="w-full h-full object-contain">
+                    <img loading="lazy" decoding="async" src="trabajando_en_ello.webp" alt="Trabajando en ello" class="w-full h-full object-contain">
                 </div>
                 <h3 class="font-headline-md text-2xl text-slate-400 mb-4">Online stores</h3>
                 <p class="text-slate-500 font-body-md mb-8 italic">We are working on the development of our online store service to take your business to the next level.</p>
@@ -481,7 +386,7 @@
     <footer class="aura-footer w-full mt-auto">
         <div class="aura-footer-inner">
             <div>
-                <a href="index-en.html" aria-label="GabuMza Web Studio"><img src="logo.png" alt="GabuMza Web Studio" loading="lazy" decoding="async"></a>
+                <a href="index-en.html" aria-label="GabuMza Web Studio"><img src="logo.webp" width="480" height="320" alt="GabuMza Web Studio" loading="lazy" decoding="async"></a>
                 <p>We build websites for businesses and personal brands.</p>
             </div>
             <nav aria-label="Footer">
@@ -537,7 +442,7 @@
             }
         }
     </script>
-    <script src="assets/aura.js"></script>
+    <script src="assets/aura.js" defer></script>
 </body>
 
 </html>

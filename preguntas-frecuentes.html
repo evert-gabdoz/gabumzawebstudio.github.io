@@ -4,97 +4,8 @@
     <meta charset="utf-8">
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <title>GabuMza Studio - Preguntas Frecuentes</title>
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
-    <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "on-tertiary-fixed-variant": "#38485d",
-                        "surface-container": "#eceef0",
-                        "inverse-surface": "#2d3133",
-                        "on-error-container": "#93000a",
-                        "on-tertiary-fixed": "#0b1c30",
-                        "surface-bright": "#f7f9fb",
-                        "secondary-fixed": "#dae2fd",
-                        "surface-container-lowest": "#ffffff",
-                        "surface": "#f7f9fb",
-                        "primary-fixed": "#ffdbca",
-                        "on-secondary": "#ffffff",
-                        "on-tertiary-container": "#29384d",
-                        "outline": "#8c7265",
-                        "on-surface": "#191c1e",
-                        "tertiary-fixed-dim": "#b7c8e1",
-                        "primary": "#9d4400",
-                        "inverse-on-surface": "#eff1f3",
-                        "on-secondary-fixed-variant": "#3f465c",
-                        "on-secondary-container": "#5c647a",
-                        "tertiary-fixed": "#d3e4fe",
-                        "secondary": "#565e74",
-                        "surface-container-high": "#e6e8ea",
-                        "on-error": "#ffffff",
-                        "on-primary-fixed": "#331100",
-                        "error-container": "#ffdad6",
-                        "tertiary": "#505f76",
-                        "secondary-container": "#dae2fd",
-                        "on-tertiary": "#ffffff",
-                        "background": "#f7f9fb",
-                        "surface-tint": "#9d4400",
-                        "primary-fixed-dim": "#ffb690",
-                        "tertiary-container": "#92a2ba",
-                        "on-primary": "#ffffff",
-                        "on-secondary-fixed": "#131b2e",
-                        "surface-container-highest": "#e0e3e5",
-                        "secondary-fixed-dim": "#bec6e0",
-                        "primary-container": "#ff7a21",
-                        "on-background": "#191c1e",
-                        "inverse-primary": "#ffb690",
-                        "surface-container-low": "#f2f4f6",
-                        "on-primary-fixed-variant": "#783200",
-                        "error": "#ba1a1a",
-                        "surface-dim": "#d8dadc",
-                        "outline-variant": "#e0c0b1",
-                        "on-primary-container": "#5f2600",
-                        "surface-variant": "#e0e3e5",
-                        "on-surface-variant": "#584237"
-                    },
-                    borderRadius: {
-                        "DEFAULT": "0.25rem",
-                        "lg": "0.5rem",
-                        "xl": "0.75rem",
-                        "full": "9999px"
-                    },
-                    spacing: {
-                        "stack-md": "16px",
-                        "section-padding": "80px",
-                        "gutter": "24px",
-                        "stack-lg": "32px",
-                        "stack-sm": "8px",
-                        "container-max": "1280px"
-                    },
-                    fontFamily: {
-                        "headline-md": ["Manrope"],
-                        "body-lg": ["Manrope"],
-                        "label-sm": ["Manrope"],
-                        "headline-xl": ["Manrope"],
-                        "headline-lg": ["Manrope"],
-                        "body-md": ["Manrope"]
-                    },
-                    fontSize: {
-                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "700" }],
-                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
-                        "label-sm": ["14px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
-                        "headline-xl": ["72px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800" }],
-                        "headline-lg": ["48px", { "lineHeight": "1.2", "fontWeight": "700" }],
-                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }]
-                    }
-                }
-            }
-        }
-    </script>
+    <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/css/preguntas-frecuentes.css">
     <style>
         .accordion-content {
             transition: max-height 0.3s ease-in-out, padding 0.3s ease-in-out, opacity 0.3s ease-in-out;
@@ -144,7 +55,6 @@
     <meta name="theme-color" content="#ff7a21">
     <meta name="description" content="Respuestas sobre plazos, dominio y hosting, cambios, soporte y el proceso de trabajo para crear tu página web.">
     <link rel="stylesheet" href="assets/aura.css">
-    <script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__auraOK)document.documentElement.classList.add('aura-fallback')},3500);</script>
 </head>
 <body class="bg-background text-on-background font-body-md antialiased selection:bg-primary-container selection:text-on-primary-container">
 <!-- TopNavBar -->
@@ -152,7 +62,7 @@
     <div class="flex justify-between items-center w-full px-gutter max-w-container-max mx-auto h-24">
         <!-- Brand Logo -->
         <a href="index.html" class="flex items-center">
-            <img src="logo.png" alt="GabuMza Studio Logo"
+            <img src="logo.webp" width="480" height="320" alt="GabuMza Studio Logo"
                 class="h-12 lg:h-[84px] lg:scale-[1.7] origin-left w-auto object-contain transition-all duration-300">
         </a>
         <!-- Desktop Navigation Links -->
@@ -191,7 +101,7 @@
 <div id="mobile-menu" class="fixed inset-0 z-50 bg-white/95 backdrop-blur-lg translate-x-full transition-transform duration-300 ease-in-out flex flex-col p-8 lg:hidden overflow-y-auto">
     <div class="flex justify-between items-center mb-12">
         <a href="index.html" class="flex items-center">
-            <img src="logo.png" alt="GabuMza Studio Logo" class="h-12 w-auto object-contain">
+            <img src="logo.webp" width="480" height="320" alt="GabuMza Studio Logo" class="h-12 w-auto object-contain">
         </a>
         <button onclick="toggleMobileMenu()" class="text-slate-900 p-2 focus:outline-none">
             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -240,9 +150,7 @@
     <!-- Hero Section -->
     <section class="pt-24 pb-16 px-gutter max-w-container-max mx-auto text-center relative">
         <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-3xl h-64 bg-primary-container/10 blur-[100px] rounded-full -z-10 pointer-events-none"></div>
-        <h1 class="text-headline-xl font-headline-xl text-on-tertiary-fixed mb-6 tracking-tight">
-            Preguntas <span class="text-primary-container">Frecuentes</span>
-        </h1>
+        <h1 class="text-headline-xl font-headline-xl text-on-tertiary-fixed mb-6 tracking-tight"> <span class="aw"><span class="awi" style="--i:0">Preguntas</span></span> <span class="text-primary-container"><span class="aw"><span class="awi aura-grad" style="--i:1">Frecuentes</span></span></span> </h1>
         <p class="text-body-lg font-body-lg text-secondary max-w-2xl mx-auto">
             Todo lo que necesitas saber para comenzar tu proyecto con nosotros.
         </p>
@@ -254,7 +162,7 @@
             <div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl shadow-sm hover:shadow-md transition-shadow overflow-hidden">
                 <button aria-expanded="false" class="accordion-button w-full flex justify-between items-center p-6 text-left focus:outline-none" onclick="toggleAccordion(this)">
                     <h3 class="text-body-lg font-headline-md text-on-tertiary-fixed pr-8">¿El dominio y hosting están incluidos?</h3>
-                    <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0">expand_more</span>
+                    <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0"><svg viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M480-344 240-584l43-43 197 197 197-197 43 43-240 240Z"/></svg></span>
                 </button>
                 <div class="accordion-content px-6 text-body-md font-body-md text-secondary">
                     <p class="">No. El dominio y el hosting deben ser adquiridos por el cliente.</p>
@@ -264,7 +172,7 @@
             <div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl shadow-sm hover:shadow-md transition-shadow overflow-hidden">
                 <button aria-expanded="false" class="accordion-button w-full flex justify-between items-center p-6 text-left focus:outline-none" onclick="toggleAccordion(this)">
                     <h3 class="text-body-lg font-headline-md text-on-tertiary-fixed pr-8">¿Cuánto tarda el desarrollo de una página web?</h3>
-                    <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0">expand_more</span>
+                    <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0"><svg viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M480-344 240-584l43-43 197 197 197-197 43 43-240 240Z"/></svg></span>
                 </button>
                 <div class="accordion-content px-6 text-body-md font-body-md text-secondary">
                     <p class="">Dependiendo del proyecto, el tiempo estimado puede variar entre 3 y 7 días.</p>
@@ -274,7 +182,7 @@
             <div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl shadow-sm hover:shadow-md transition-shadow overflow-hidden">
                 <button aria-expanded="false" class="accordion-button w-full flex justify-between items-center p-6 text-left focus:outline-none" onclick="toggleAccordion(this)">
                     <h3 class="text-body-lg font-headline-md text-on-tertiary-fixed pr-8">¿La página funcionará en celulares y tablets?</h3>
-                    <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0">expand_more</span>
+                    <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0"><svg viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M480-344 240-584l43-43 197 197 197-197 43 43-240 240Z"/></svg></span>
                 </button>
                 <div class="accordion-content px-6 text-body-md font-body-md text-secondary">
                     <p class="">Sí. Todas nuestras páginas están optimizadas para dispositivos móviles.</p>
@@ -284,7 +192,7 @@
             <div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl shadow-sm hover:shadow-md transition-shadow overflow-hidden">
     <button aria-expanded="false" class="accordion-button w-full flex justify-between items-center p-6 text-left focus:outline-none" onclick="toggleAccordion(this)">
         <h3 class="text-body-lg font-headline-md text-on-tertiary-fixed pr-8">¿Necesito tener todo el contenido listo?</h3>
-        <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0">expand_more</span>
+        <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0"><svg viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M480-344 240-584l43-43 197 197 197-197 43 43-240 240Z"/></svg></span>
     </button>
     <div class="accordion-content px-6 text-body-md font-body-md text-secondary">
         <p class="">No necesariamente. Podemos orientarte sobre qué información, textos e imágenes necesitas.</p>
@@ -294,7 +202,7 @@
             <div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl shadow-sm hover:shadow-md transition-shadow overflow-hidden">
                 <button aria-expanded="false" class="accordion-button w-full flex justify-between items-center p-6 text-left focus:outline-none" onclick="toggleAccordion(this)">
                     <h3 class="text-body-lg font-headline-md text-on-tertiary-fixed pr-8">¿Puedo solicitar cambios durante el desarrollo?</h3>
-                    <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0">expand_more</span>
+                    <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0"><svg viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M480-344 240-584l43-43 197 197 197-197 43 43-240 240Z"/></svg></span>
                 </button>
                 <div class="accordion-content px-6 text-body-md font-body-md text-secondary">
                     <p class="">Sí. Durante el proceso se realizan revisiones para ajustar detalles importantes del diseño.</p>
@@ -304,7 +212,7 @@
             <div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl shadow-sm hover:shadow-md transition-shadow overflow-hidden">
                 <button aria-expanded="false" class="accordion-button w-full flex justify-between items-center p-6 text-left focus:outline-none" onclick="toggleAccordion(this)">
                     <h3 class="text-body-lg font-headline-md text-on-tertiary-fixed pr-8">¿Qué necesito para comenzar?</h3>
-                    <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0">expand_more</span>
+                    <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0"><svg viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M480-344 240-584l43-43 197 197 197-197 43 43-240 240Z"/></svg></span>
                 </button>
                 <div class="accordion-content px-6 text-body-md font-body-md text-secondary">
                     <p class="">Solo necesitamos información básica sobre tu negocio, servicios, redes sociales y referencias si las tienes.</p>
@@ -314,7 +222,7 @@
             <div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl shadow-sm hover:shadow-md transition-shadow overflow-hidden">
                 <button aria-expanded="false" class="accordion-button w-full flex justify-between items-center p-6 text-left focus:outline-none" onclick="toggleAccordion(this)">
                     <h3 class="text-body-lg font-headline-md text-on-tertiary-fixed pr-8">¿Las páginas incluyen formulario de contacto?</h3>
-                    <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0">expand_more</span>
+                    <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0"><svg viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M480-344 240-584l43-43 197 197 197-197 43 43-240 240Z"/></svg></span>
                 </button>
                 <div class="accordion-content px-6 text-body-md font-body-md text-secondary">
                     <p class="">Sí. Podemos integrar botones de WhatsApp, formularios y enlaces a redes sociales.</p>
@@ -324,7 +232,7 @@
             <div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl shadow-sm hover:shadow-md transition-shadow overflow-hidden">
                 <button aria-expanded="false" class="accordion-button w-full flex justify-between items-center p-6 text-left focus:outline-none" onclick="toggleAccordion(this)">
                     <h3 class="text-body-lg font-headline-md text-on-tertiary-fixed pr-8">¿Puedo actualizar mi página en el futuro?</h3>
-                    <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0">expand_more</span>
+                    <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0"><svg viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M480-344 240-584l43-43 197 197 197-197 43 43-240 240Z"/></svg></span>
                 </button>
                 <div class="accordion-content px-6 text-body-md font-body-md text-secondary">
                     <p class="">Sí. La página puede ampliarse o modificarse más adelante según las necesidades de tu negocio.</p>
@@ -334,7 +242,7 @@
             <div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl shadow-sm hover:shadow-md transition-shadow overflow-hidden">
                 <button aria-expanded="false" class="accordion-button w-full flex justify-between items-center p-6 text-left focus:outline-none" onclick="toggleAccordion(this)">
                     <h3 class="text-body-lg font-headline-md text-on-tertiary-fixed pr-8">¿Qué tipo de negocios pueden solicitar una página web?</h3>
-                    <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0">expand_more</span>
+                    <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0"><svg viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M480-344 240-584l43-43 197 197 197-197 43 43-240 240Z"/></svg></span>
                 </button>
                 <div class="accordion-content px-6 text-body-md font-body-md text-secondary">
                     <p class="">Trabajamos con emprendimientos, marcas personales, pequeños negocios y proyectos digitales.</p>
@@ -344,7 +252,7 @@
             <div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl shadow-sm hover:shadow-md transition-shadow overflow-hidden">
                 <button aria-expanded="false" class="accordion-button w-full flex justify-between items-center p-6 text-left focus:outline-none" onclick="toggleAccordion(this)">
                     <h3 class="text-body-lg font-headline-md text-on-tertiary-fixed pr-8">¿Ofrecen tiendas online?</h3>
-                    <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0">expand_more</span>
+                    <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0"><svg viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M480-344 240-584l43-43 197 197 197-197 43 43-240 240Z"/></svg></span>
                 </button>
                 <div class="accordion-content px-6 text-body-md font-body-md text-secondary">
                     <p class="">Actualmente estamos trabajando en nuestras soluciones e-commerce. Próximamente disponibles.</p>
@@ -354,7 +262,7 @@
             <div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl shadow-sm hover:shadow-md transition-shadow overflow-hidden">
                 <button aria-expanded="false" class="accordion-button w-full flex justify-between items-center p-6 text-left focus:outline-none" onclick="toggleAccordion(this)">
                     <h3 class="text-body-lg font-headline-md text-on-tertiary-fixed pr-8">¿La página será personalizada?</h3>
-                    <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0">expand_more</span>
+                    <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0"><svg viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M480-344 240-584l43-43 197 197 197-197 43 43-240 240Z"/></svg></span>
                 </button>
                 <div class="accordion-content px-6 text-body-md font-body-md text-secondary">
                     <p class="">Sí. Cada proyecto se adapta al estilo y necesidades del cliente.</p>
@@ -364,7 +272,7 @@
             <div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl shadow-sm hover:shadow-md transition-shadow overflow-hidden">
                 <button aria-expanded="false" class="accordion-button w-full flex justify-between items-center p-6 text-left focus:outline-none" onclick="toggleAccordion(this)">
                     <h3 class="text-body-lg font-headline-md text-on-tertiary-fixed pr-8">¿Cómo se realiza el proceso de trabajo?</h3>
-                    <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0">expand_more</span>
+                    <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0"><svg viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M480-344 240-584l43-43 197 197 197-197 43 43-240 240Z"/></svg></span>
                 </button>
                 <div class="accordion-content px-6 text-body-md font-body-md text-secondary">
                     <p class="">Primero conversamos sobre tu idea, luego diseñamos la estructura y finalmente desarrollamos la página para su revisión.</p>
@@ -374,7 +282,7 @@
             <div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl shadow-sm hover:shadow-md transition-shadow overflow-hidden">
                 <button aria-expanded="false" class="accordion-button w-full flex justify-between items-center p-6 text-left focus:outline-none" onclick="toggleAccordion(this)">
                     <h3 class="text-body-lg font-headline-md text-on-tertiary-fixed pr-8">¿Puedo usar mi propia idea o diseño?</h3>
-                    <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0">expand_more</span>
+                    <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0"><svg viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M480-344 240-584l43-43 197 197 197-197 43 43-240 240Z"/></svg></span>
                 </button>
                 <div class="accordion-content px-6 text-body-md font-body-md text-secondary">
                     <p class="">Sí. Si tienes referencias o una idea específica, podemos tomarla como base para el proyecto.</p>
@@ -384,7 +292,7 @@
             <div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl shadow-sm hover:shadow-md transition-shadow overflow-hidden">
                 <button aria-expanded="false" class="accordion-button w-full flex justify-between items-center p-6 text-left focus:outline-none" onclick="toggleAccordion(this)">
                     <h3 class="text-body-lg font-headline-md text-on-tertiary-fixed pr-8">¿Ofrecen mantenimiento o soporte?</h3>
-                    <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0">expand_more</span>
+                    <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0"><svg viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M480-344 240-584l43-43 197 197 197-197 43 43-240 240Z"/></svg></span>
                 </button>
                 <div class="accordion-content px-6 text-body-md font-body-md text-secondary">
                     <p class="">Podemos ayudarte con actualizaciones o ajustes básicos después de la entrega del proyecto.</p>
@@ -394,7 +302,7 @@
             <div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl shadow-sm hover:shadow-md transition-shadow overflow-hidden">
                 <button aria-expanded="false" class="accordion-button w-full flex justify-between items-center p-6 text-left focus:outline-none" onclick="toggleAccordion(this)">
                     <h3 class="text-body-lg font-headline-md text-on-tertiary-fixed pr-8">¿Cómo puedo solicitar mi página web?</h3>
-                    <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0">expand_more</span>
+                    <span class="material-symbols-outlined text-primary-container accordion-icon flex-shrink-0"><svg viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M480-344 240-584l43-43 197 197 197-197 43 43-240 240Z"/></svg></span>
                 </button>
                 <div class="accordion-content px-6 text-body-md font-body-md text-secondary">
                     <p class="">Puedes escribirnos directamente mediante WhatsApp o nuestras redes sociales para comenzar.</p>
@@ -406,7 +314,7 @@
     <section class="py-24 px-gutter text-center bg-surface-container/30 border-t border-outline-variant/20 mt-16">
         <div class="max-w-3xl mx-auto">
             <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary-container/20 text-primary-container mb-6">
-                <span class="material-symbols-outlined" style="font-size: 32px;">forum</span>
+                <span class="material-symbols-outlined" style="font-size: 32px;"><svg viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M880-81 721-240H300q-24.75 0-42.37-17.63Q240-275.25 240-300v-80h440q24.75 0 42.38-17.63Q740-415.25 740-440v-280h80q24.75 0 42.38 17.62Q880-684.75 880-660v579ZM140-425l75-75h405v-320H140v395ZM80-280v-540q0-24.75 17.63-42.38Q115.25-880 140-880h480q24.75 0 42.38 17.62Q680-844.75 680-820v320q0 24.75-17.62 42.37Q644.75-440 620-440H240L80-280Zm60-220v-320 320Z"/></svg></span>
             </div>
             <h2 class="text-headline-lg font-headline-lg text-on-tertiary-fixed mb-6">
                 ¿Tienes más dudas? <br> Hablemos por WhatsApp
@@ -424,7 +332,7 @@
 <footer class="aura-footer w-full mt-auto">
         <div class="aura-footer-inner">
             <div>
-                <a href="index.html" aria-label="GabuMza Web Studio"><img src="logo.png" alt="GabuMza Web Studio" loading="lazy" decoding="async"></a>
+                <a href="index.html" aria-label="GabuMza Web Studio"><img src="logo.webp" width="480" height="320" alt="GabuMza Web Studio" loading="lazy" decoding="async"></a>
                 <p>Hacemos páginas web para negocios y marcas personales.</p>
             </div>
             <nav aria-label="Pie de página">
@@ -464,6 +372,6 @@
         }
     }
 </script>
-    <script src="assets/aura.js"></script>
+    <script src="assets/aura.js" defer></script>
 </body>
 </html>

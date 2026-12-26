@@ -4,106 +4,8 @@
     <meta charset="utf-8">
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <title>GabuMza Studio - Designs</title>
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
-    <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    "colors": {
-                        "tertiary": "#505f76",
-                        "surface-tint": "#9d4400",
-                        "on-secondary-fixed-variant": "#3f465c",
-                        "on-primary-fixed": "#331100",
-                        "inverse-on-surface": "#eff1f3",
-                        "surface-dim": "#d8dadc",
-                        "on-tertiary": "#ffffff",
-                        "surface-container-lowest": "#ffffff",
-                        "on-primary-container": "#5f2600",
-                        "surface-container": "#eceef0",
-                        "tertiary-fixed": "#d3e4fe",
-                        "on-primary": "#ffffff",
-                        "inverse-primary": "#ffb690",
-                        "secondary-fixed-dim": "#bec6e0",
-                        "inverse-surface": "#2d3133",
-                        "surface-bright": "#f7f9fb",
-                        "primary-container": "#ff7a21",
-                        "on-tertiary-fixed": "#0b1c30",
-                        "error": "#ba1a1a",
-                        "on-background": "#191c1e",
-                        "on-surface": "#191c1e",
-                        "secondary": "#565e74",
-                        "tertiary-fixed-dim": "#b7c8e1",
-                        "on-primary-fixed-variant": "#783200",
-                        "on-secondary-fixed": "#131b2e",
-                        "on-secondary": "#ffffff",
-                        "on-tertiary-fixed-variant": "#38485d",
-                        "primary-fixed-dim": "#ffb690",
-                        "background": "#f7f9fb",
-                        "surface-variant": "#e0e3e5",
-                        "on-error-container": "#93000a",
-                        "on-secondary-container": "#5c647a",
-                        "secondary-fixed": "#dae2fd",
-                        "primary": "#9d4400",
-                        "secondary-container": "#dae2fd",
-                        "outline-variant": "#e0c0b1",
-                        "surface": "#f7f9fb",
-                        "surface-container-low": "#f2f4f6",
-                        "on-tertiary-container": "#29384d",
-                        "tertiary-container": "#92a2ba",
-                        "on-error": "#ffffff",
-                        "primary-fixed": "#ffdbca",
-                        "on-surface-variant": "#584237",
-                        "error-container": "#ffdad6",
-                        "surface-container-highest": "#e0e3e5",
-                        "outline": "#8c7265",
-                        "surface-container-high": "#e6e8ea"
-                    },
-                    "borderRadius": {
-                        "DEFAULT": "0.25rem",
-                        "lg": "0.5rem",
-                        "xl": "0.75rem",
-                        "full": "9999px"
-                    },
-                    "spacing": {
-                        "stack-lg": "32px",
-                        "gutter": "24px",
-                        "section-padding": "80px",
-                        "stack-md": "16px",
-                        "stack-sm": "8px",
-                        "container-max": "1280px"
-                    },
-                    "fontFamily": {
-                        "body-lg": ["Manrope"],
-                        "headline-lg": ["Manrope"],
-                        "headline-md": ["Manrope"],
-                        "headline-xl": ["Manrope"],
-                        "label-sm": ["Manrope"],
-                        "body-md": ["Manrope"]
-                    },
-                    "fontSize": {
-                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
-                        "headline-lg": ["48px", { "lineHeight": "1.2", "fontWeight": "700" }],
-                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "700" }],
-                        "headline-xl": ["72px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800" }],
-                        "label-sm": ["14px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
-                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }]
-                    },
-                    animation: {
-                        'infinite-scroll': 'scroll 40s linear infinite',
-                    },
-                    keyframes: {
-                        scroll: {
-                            '0%': { transform: 'translateX(0)' },
-                            '100%': { transform: 'translateX(calc(-250px * 4 - 24px * 4))' }, // Adjust based on card width + gap
-                        }
-                    }
-                },
-            },
-        }
-    </script>
+    <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/css/designs-en.css">
     <style>
         .carousel-track:hover {
             animation-play-state: paused;
@@ -146,7 +48,6 @@
     <meta name="theme-color" content="#ff7a21">
     <meta name="description" content="Websites that are already live and design examples by industry. See the MediaNet Solar project.">
     <link rel="stylesheet" href="assets/aura.css">
-    <script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__auraOK)document.documentElement.classList.add('aura-fallback')},3500);</script>
 </head>
 <body class="bg-background text-on-background font-body-lg antialiased selection:bg-primary-container selection:text-on-primary-container min-h-screen flex flex-col">
 <!-- TopNavBar -->
@@ -154,7 +55,7 @@
     <div class="flex justify-between items-center w-full px-gutter max-w-container-max mx-auto h-24">
         <!-- Brand Logo -->
         <a href="index-en.html" class="flex items-center">
-            <img src="logo_en.png" alt="GabuMza Studio Logo"
+            <img src="logo_en.webp" width="480" height="320" alt="GabuMza Studio Logo"
                 class="h-12 lg:h-[84px] lg:scale-[1.7] origin-left w-auto object-contain transition-all duration-300">
         </a>
         <!-- Desktop Navigation Links -->
@@ -193,7 +94,7 @@
 <div id="mobile-menu" class="fixed inset-0 z-50 bg-white/95 backdrop-blur-lg translate-x-full transition-transform duration-300 ease-in-out flex flex-col p-8 lg:hidden overflow-y-auto">
     <div class="flex justify-between items-center mb-12">
         <a href="index-en.html" class="flex items-center">
-            <img src="logo_en.png" alt="GabuMza Studio Logo" class="h-12 w-auto object-contain">
+            <img src="logo_en.webp" width="480" height="320" alt="GabuMza Studio Logo" class="h-12 w-auto object-contain">
         </a>
         <button onclick="toggleMobileMenu()" class="text-slate-900 p-2 focus:outline-none">
             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -244,15 +145,13 @@
         <!-- Decorative blur blobs -->
         <div class="absolute top-0 left-1/4 w-96 h-96 bg-primary-container/20 rounded-full mix-blend-multiply filter blur-3xl opacity-70 -z-10"></div>
         <div class="absolute bottom-0 right-1/4 w-96 h-96 bg-tertiary-container/20 rounded-full mix-blend-multiply filter blur-3xl opacity-70 -z-10"></div>
-        <h1 class="text-headline-xl font-headline-xl text-on-background mb-stack-md relative z-10">
-            Our Designs
-        </h1>
+        <h1 class="text-headline-xl font-headline-xl text-on-background mb-stack-md relative z-10"> <span class="aw"><span class="awi" style="--i:0">Our</span></span> <span class="aw"><span class="awi" style="--i:1">Designs</span></span> </h1>
         <p class="text-body-lg font-body-lg text-secondary max-w-2xl mx-auto mb-stack-lg relative z-10">
             Explore our premium creations for different industries. Each project is designed with a meticulous focus on user experience and brand identity.
         </p>
         <div class="flex gap-4 justify-center">
             <button onclick="document.getElementById('paginas-realizadas').scrollIntoView({ behavior: 'smooth' });" class="aura-magnetic bg-primary text-on-primary hover:bg-primary/90 transition-colors px-8 py-4 rounded-full text-label-sm font-label-sm shadow-sm flex items-center gap-2">
-                View Projects <span class="material-symbols-outlined" style="font-size: 18px;">explore</span>
+                View Projects <span class="material-symbols-outlined" style="font-size: 18px;"><svg viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="m303-303 270-83 83-270-270 83-83 270Zm176.76-137q-16.76 0-28.26-11.74-11.5-11.73-11.5-28.5 0-16.76 11.74-28.26 11.73-11.5 28.5-11.5 16.76 0 28.26 11.74 11.5 11.73 11.5 28.5 0 16.76-11.74 28.26-11.73 11.5-28.5 11.5Zm.51 360q-82.74 0-155.5-31.5Q252-143 197.5-197.5t-86-127.34Q80-397.68 80-480.5t31.5-155.66Q143-709 197.5-763t127.34-85.5Q397.68-880 480.5-880t155.66 31.5Q709-817 763-763t85.5 127Q880-563 880-480.27q0 82.74-31.5 155.5Q817-252 763-197.68q-54 54.31-127 86Q563-80 480.27-80Zm.22-60Q622-140 721-239.49q99-99.48 99-241Q820-622 721-721t-240.51-99q-141.52 0-241 99Q140-622 140-480.49q0 141.52 99.49 241 99.48 99.49 241 99.49ZM480-480Z"/></svg></span>
             </button>
         </div>
     </section>
@@ -299,7 +198,7 @@
                 <p>The assessment form is at the top and lets people attach a photo of their electricity bill. Below it come the benefits, the four systems with who each one suits, a comparison table, the design process and photos of finished installations. The button on each system leads to the same form.</p>
                 <dl class="pr-dl"><dt>Client</dt><dd>MediaNet</dd><dt>Type</dt><dd>Landing page</dd><dt>Industry</dt><dd>Solar energy for homes and businesses</dd><dt>Goal</dt><dd>Collect electricity usage assessment requests</dd><dt>Includes</dt><dd>Form with bill photo upload, WhatsApp and a mobile version</dd><dt>Year</dt><dd>2026</dd></dl>
                 <a class="pr-cta" href="https://solar.medianet-pa.com/" target="_blank" rel="noopener noreferrer">
-                    <span>View live site</span><span class="material-symbols-outlined" aria-hidden="true">north_east</span>
+                    <span>View live site</span><span class="material-symbols-outlined" aria-hidden="true"><svg viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="m202-160-42-42 498-498H364v-60h396v396h-60v-294L202-160Z"/></svg></span>
                 </a>
             </article>
         </div>
@@ -322,17 +221,18 @@
                 <p class="text-body-md font-body-md text-secondary mt-2">Visual solutions tailored to each sector.</p>
             </div>
             <div class="hidden md:flex gap-2">
-                <button data-rail-prev aria-label="Previous" class="aura-rail-btn w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-surface-variant transition-colors"><span class="material-symbols-outlined">arrow_back</span></button>
-                <button data-rail-next aria-label="Next" class="aura-rail-btn w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-surface-variant transition-colors"><span class="material-symbols-outlined">arrow_forward</span></button>
+                <button data-rail-prev aria-label="Previous" class="aura-rail-btn w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-surface-variant transition-colors"><span class="material-symbols-outlined"><svg viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="m274-450 248 248-42 42-320-320 320-320 42 42-248 248h526v60H274Z"/></svg></span></button>
+                <button data-rail-next aria-label="Next" class="aura-rail-btn w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-surface-variant transition-colors"><span class="material-symbols-outlined"><svg viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M686-450H160v-60h526L438-758l42-42 320 320-320 320-42-42 248-248Z"/></svg></span></button>
             </div>
         </div>
         <!-- Carousel Container -->
         <div data-aura-skip>
             <div class="aura-rail" data-rail tabindex="0" aria-label="Industries carousel">
+<div class="aura-track">
 <!-- Card 1: Luxury Barbershop -->
                 <div data-rail-card class="mr-6 w-[300px] md:w-[400px] flex-shrink-0 bg-surface rounded-xl shadow-sm border border-outline-variant/30 overflow-hidden group">
                     <div class="h-[250px] overflow-hidden relative">
-                        <img alt="Luxury Barbershop Website Design Mockup" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" data-alt="A sleek, dark-themed mockup of a luxury barbershop website displayed on a desktop screen. The design features a moody, premium aesthetic with deep black backgrounds and elegant gold typography. High-quality imagery of a barber working is prominent. The overall layout is sophisticated, clean, and minimalist, fitting a high-end grooming brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAez4K3lRzTGRH-Ieq242_a6m_SJtzam8Y1aXAShZfU6RmrdvNnmkxZE3ORRIY1Ry2zqx63u6bE4BFSE8I550GTVQnwVVfyx_rsrAVof9lc2uvgy_Nf6B4gxHVewP0r18QLgsNn3BF_hoVIfHKgzr95CfQcY19Z6xMZ7Gxyao7HGxijO9XX7oAE5UkzotCpQaPXQNR6Cp2ktjcmmq2Rkksqt_ZwbR0_RyZLbYJwnwi4GVlrhUQwPgga-EOgsrK6tKcL6p-zyNdjOKk">
+                        <img loading="lazy" decoding="async" alt="Luxury Barbershop Website Design Mockup" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" data-alt="A sleek, dark-themed mockup of a luxury barbershop website displayed on a desktop screen. The design features a moody, premium aesthetic with deep black backgrounds and elegant gold typography. High-quality imagery of a barber working is prominent. The overall layout is sophisticated, clean, and minimalist, fitting a high-end grooming brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAez4K3lRzTGRH-Ieq242_a6m_SJtzam8Y1aXAShZfU6RmrdvNnmkxZE3ORRIY1Ry2zqx63u6bE4BFSE8I550GTVQnwVVfyx_rsrAVof9lc2uvgy_Nf6B4gxHVewP0r18QLgsNn3BF_hoVIfHKgzr95CfQcY19Z6xMZ7Gxyao7HGxijO9XX7oAE5UkzotCpQaPXQNR6Cp2ktjcmmq2Rkksqt_ZwbR0_RyZLbYJwnwi4GVlrhUQwPgga-EOgsrK6tKcL6p-zyNdjOKk">
                         <div class="absolute top-4 left-4 bg-surface/90 backdrop-blur-sm px-3 py-1 rounded-full border border-outline-variant/50 flex items-center gap-1">
                             <span class="w-2 h-2 rounded-full bg-primary"></span>
                             <span class="text-label-sm font-label-sm text-on-surface">Lifestyle</span>
@@ -346,7 +246,7 @@
 <!-- Card 2: Dental Clinic -->
                 <div data-rail-card class="mr-6 w-[300px] md:w-[400px] flex-shrink-0 bg-surface rounded-xl shadow-sm border border-outline-variant/30 overflow-hidden group">
                     <div class="h-[250px] overflow-hidden relative">
-                        <img alt="Dental Clinic Website Design Mockup" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" data-alt="A bright, modern mockup of a dental clinic website shown on a computer monitor. The design uses a clean white background with a vibrant, clinical teal or light blue accent color. It features a large hero image of smiling dental professionals. The layout is structured, trustworthy, and heavily utilizes white space to convey cleanliness and professionalism." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDJpEqkqROU1WsSOKdOF91bNwKIU--BZ0C5hWiLViq_E_TAD1V6m-tZwxj1ePAmRa8Rq4CyZrjIu0i4Woy5jNRrneJdMLDkaz4ZrpS898osPOk80Kd6K0vpNKr1Wlc7DbXEtkQcL___-94yDXIC4OHVapfqvAIXpPqmGRrL-5LCv3A5d0SYS5ZXDlw0YlTG1oW6n40wHE5sU1AF631XXVymNr0N3y4OKqGMvrlbcGbknUaFElU1R28adZRmef-LiWqjMgO9l4GR-I">
+                        <img loading="lazy" decoding="async" alt="Dental Clinic Website Design Mockup" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" data-alt="A bright, modern mockup of a dental clinic website shown on a computer monitor. The design uses a clean white background with a vibrant, clinical teal or light blue accent color. It features a large hero image of smiling dental professionals. The layout is structured, trustworthy, and heavily utilizes white space to convey cleanliness and professionalism." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDJpEqkqROU1WsSOKdOF91bNwKIU--BZ0C5hWiLViq_E_TAD1V6m-tZwxj1ePAmRa8Rq4CyZrjIu0i4Woy5jNRrneJdMLDkaz4ZrpS898osPOk80Kd6K0vpNKr1Wlc7DbXEtkQcL___-94yDXIC4OHVapfqvAIXpPqmGRrL-5LCv3A5d0SYS5ZXDlw0YlTG1oW6n40wHE5sU1AF631XXVymNr0N3y4OKqGMvrlbcGbknUaFElU1R28adZRmef-LiWqjMgO9l4GR-I">
                         <div class="absolute top-4 left-4 bg-surface/90 backdrop-blur-sm px-3 py-1 rounded-full border border-outline-variant/50 flex items-center gap-1">
                             <span class="w-2 h-2 rounded-full bg-tertiary"></span>
                             <span class="text-label-sm font-label-sm text-on-surface">Health</span>
@@ -360,7 +260,7 @@
 <!-- Card 3: Fitness Center -->
                 <div data-rail-card class="mr-6 w-[300px] md:w-[400px] flex-shrink-0 bg-surface rounded-xl shadow-sm border border-outline-variant/30 overflow-hidden group">
                     <div class="h-[250px] overflow-hidden relative">
-                        <img alt="Fitness Center Website Design Mockup" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" data-alt="An energetic, dark-mode mockup of a fitness center website. The design is bold, utilizing high-contrast neon accents against a black background to evoke power and intensity. Dynamic imagery of athletes working out dominates the hero section. Typography is large, uppercase, and aggressive, suiting a modern, high-performance gym brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtS_LWq6H3LpzZPPLH5KZP1cT6_nSwA5Wr-ZXumhfKKji_FP63L_hUmszzY0ndLBDZLs-olNxybYIkXDInZyVJso9TcT0LyEWAYuXB08VCk1HUsKHDYI_24DeHMUViKJveWDC_cCylqBFui_0fd9JIriwWvfWQJef2Jy1HVVcoW4ka54LtBnQP53cXtKfNPcKlrA4602nHqCOUw9nwW_eXqfY1m7GNGiNx-zDHBJyswjFBuPe_Z95m8qJdwOMo9lN4OXTsKthJK3s">
+                        <img loading="lazy" decoding="async" alt="Fitness Center Website Design Mockup" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" data-alt="An energetic, dark-mode mockup of a fitness center website. The design is bold, utilizing high-contrast neon accents against a black background to evoke power and intensity. Dynamic imagery of athletes working out dominates the hero section. Typography is large, uppercase, and aggressive, suiting a modern, high-performance gym brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtS_LWq6H3LpzZPPLH5KZP1cT6_nSwA5Wr-ZXumhfKKji_FP63L_hUmszzY0ndLBDZLs-olNxybYIkXDInZyVJso9TcT0LyEWAYuXB08VCk1HUsKHDYI_24DeHMUViKJveWDC_cCylqBFui_0fd9JIriwWvfWQJef2Jy1HVVcoW4ka54LtBnQP53cXtKfNPcKlrA4602nHqCOUw9nwW_eXqfY1m7GNGiNx-zDHBJyswjFBuPe_Z95m8qJdwOMo9lN4OXTsKthJK3s">
                         <div class="absolute top-4 left-4 bg-surface/90 backdrop-blur-sm px-3 py-1 rounded-full border border-outline-variant/50 flex items-center gap-1">
                             <span class="w-2 h-2 rounded-full bg-error"></span>
                             <span class="text-label-sm font-label-sm text-on-surface">Sports</span>
@@ -374,7 +274,7 @@
 <!-- Card 4: Corporate SaaS -->
                 <div data-rail-card class="mr-6 w-[300px] md:w-[400px] flex-shrink-0 bg-surface rounded-xl shadow-sm border border-outline-variant/30 overflow-hidden group">
                     <div class="h-[250px] overflow-hidden relative">
-                        <img alt="Corporate SaaS Website Design Mockup" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" data-alt="A highly professional, minimalist mockup of a Corporate SaaS platform website. The design is very clean, utilizing ample white space, a structured grid layout, and a corporate blue color palette. Abstract, modern vector graphics or subtle gradients are used to illustrate technology. The UI feels trustworthy, scalable, and tailored for B2B enterprise clients." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAou19wEC305cZDXHdM7sAvZvXZ4VTAS-OdFDRzNhpX6m9isXl3r9Y9OqK9stnZYByLHRcVsP6ouB5JEZIufpYBfEX5Ug5PKgqvbhQR0OPHhemlF8zEbQ3Z_fQ3cW5KJpWWJLH4diO99K-lhPxKSzjlJzGkKzxlPpn81Xdr3W_ZnboqZ9jqIaPcP_hY9wux6f7b7tDBHquFX8Wj-XJlwKyFn4_m5H25OPRjAoZBR4y1DgwkpioZFeK9hPaicTJ5Kvji4II_-S6DmpY">
+                        <img loading="lazy" decoding="async" alt="Corporate SaaS Website Design Mockup" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" data-alt="A highly professional, minimalist mockup of a Corporate SaaS platform website. The design is very clean, utilizing ample white space, a structured grid layout, and a corporate blue color palette. Abstract, modern vector graphics or subtle gradients are used to illustrate technology. The UI feels trustworthy, scalable, and tailored for B2B enterprise clients." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAou19wEC305cZDXHdM7sAvZvXZ4VTAS-OdFDRzNhpX6m9isXl3r9Y9OqK9stnZYByLHRcVsP6ouB5JEZIufpYBfEX5Ug5PKgqvbhQR0OPHhemlF8zEbQ3Z_fQ3cW5KJpWWJLH4diO99K-lhPxKSzjlJzGkKzxlPpn81Xdr3W_ZnboqZ9jqIaPcP_hY9wux6f7b7tDBHquFX8Wj-XJlwKyFn4_m5H25OPRjAoZBR4y1DgwkpioZFeK9hPaicTJ5Kvji4II_-S6DmpY">
                         <div class="absolute top-4 left-4 bg-surface/90 backdrop-blur-sm px-3 py-1 rounded-full border border-outline-variant/50 flex items-center gap-1">
                             <span class="w-2 h-2 rounded-full bg-primary-container"></span>
                             <span class="text-label-sm font-label-sm text-on-surface">Technology</span>
@@ -388,7 +288,7 @@
 
                 <div aria-hidden="true" class="mr-6 w-[300px] md:w-[400px] flex-shrink-0 bg-surface rounded-xl shadow-sm border border-outline-variant/30 overflow-hidden group">
                     <div class="h-[250px] overflow-hidden relative">
-                        <img alt="" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" data-alt="A sleek, dark-themed mockup of a luxury barbershop website displayed on a desktop screen. The design features a moody, premium aesthetic with deep black backgrounds and elegant gold typography. High-quality imagery of a barber working is prominent. The overall layout is sophisticated, clean, and minimalist, fitting a high-end grooming brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAez4K3lRzTGRH-Ieq242_a6m_SJtzam8Y1aXAShZfU6RmrdvNnmkxZE3ORRIY1Ry2zqx63u6bE4BFSE8I550GTVQnwVVfyx_rsrAVof9lc2uvgy_Nf6B4gxHVewP0r18QLgsNn3BF_hoVIfHKgzr95CfQcY19Z6xMZ7Gxyao7HGxijO9XX7oAE5UkzotCpQaPXQNR6Cp2ktjcmmq2Rkksqt_ZwbR0_RyZLbYJwnwi4GVlrhUQwPgga-EOgsrK6tKcL6p-zyNdjOKk">
+                        <img loading="lazy" decoding="async" alt="" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" data-alt="A sleek, dark-themed mockup of a luxury barbershop website displayed on a desktop screen. The design features a moody, premium aesthetic with deep black backgrounds and elegant gold typography. High-quality imagery of a barber working is prominent. The overall layout is sophisticated, clean, and minimalist, fitting a high-end grooming brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAez4K3lRzTGRH-Ieq242_a6m_SJtzam8Y1aXAShZfU6RmrdvNnmkxZE3ORRIY1Ry2zqx63u6bE4BFSE8I550GTVQnwVVfyx_rsrAVof9lc2uvgy_Nf6B4gxHVewP0r18QLgsNn3BF_hoVIfHKgzr95CfQcY19Z6xMZ7Gxyao7HGxijO9XX7oAE5UkzotCpQaPXQNR6Cp2ktjcmmq2Rkksqt_ZwbR0_RyZLbYJwnwi4GVlrhUQwPgga-EOgsrK6tKcL6p-zyNdjOKk">
                         <div class="absolute top-4 left-4 bg-surface/90 backdrop-blur-sm px-3 py-1 rounded-full border border-outline-variant/50 flex items-center gap-1">
                             <span class="w-2 h-2 rounded-full bg-primary"></span>
                             <span class="text-label-sm font-label-sm text-on-surface">Lifestyle</span>
@@ -402,7 +302,7 @@
 
                 <div aria-hidden="true" class="mr-6 w-[300px] md:w-[400px] flex-shrink-0 bg-surface rounded-xl shadow-sm border border-outline-variant/30 overflow-hidden group">
                     <div class="h-[250px] overflow-hidden relative">
-                        <img alt="" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" data-alt="A bright, modern mockup of a dental clinic website shown on a computer monitor. The design uses a clean white background with a vibrant, clinical teal or light blue accent color. It features a large hero image of smiling dental professionals. The layout is structured, trustworthy, and heavily utilizes white space to convey cleanliness and professionalism." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDJpEqkqROU1WsSOKdOF91bNwKIU--BZ0C5hWiLViq_E_TAD1V6m-tZwxj1ePAmRa8Rq4CyZrjIu0i4Woy5jNRrneJdMLDkaz4ZrpS898osPOk80Kd6K0vpNKr1Wlc7DbXEtkQcL___-94yDXIC4OHVapfqvAIXpPqmGRrL-5LCv3A5d0SYS5ZXDlw0YlTG1oW6n40wHE5sU1AF631XXVymNr0N3y4OKqGMvrlbcGbknUaFElU1R28adZRmef-LiWqjMgO9l4GR-I">
+                        <img loading="lazy" decoding="async" alt="" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" data-alt="A bright, modern mockup of a dental clinic website shown on a computer monitor. The design uses a clean white background with a vibrant, clinical teal or light blue accent color. It features a large hero image of smiling dental professionals. The layout is structured, trustworthy, and heavily utilizes white space to convey cleanliness and professionalism." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDJpEqkqROU1WsSOKdOF91bNwKIU--BZ0C5hWiLViq_E_TAD1V6m-tZwxj1ePAmRa8Rq4CyZrjIu0i4Woy5jNRrneJdMLDkaz4ZrpS898osPOk80Kd6K0vpNKr1Wlc7DbXEtkQcL___-94yDXIC4OHVapfqvAIXpPqmGRrL-5LCv3A5d0SYS5ZXDlw0YlTG1oW6n40wHE5sU1AF631XXVymNr0N3y4OKqGMvrlbcGbknUaFElU1R28adZRmef-LiWqjMgO9l4GR-I">
                         <div class="absolute top-4 left-4 bg-surface/90 backdrop-blur-sm px-3 py-1 rounded-full border border-outline-variant/50 flex items-center gap-1">
                             <span class="w-2 h-2 rounded-full bg-tertiary"></span>
                             <span class="text-label-sm font-label-sm text-on-surface">Health</span>
@@ -416,7 +316,7 @@
 
                 <div aria-hidden="true" class="mr-6 w-[300px] md:w-[400px] flex-shrink-0 bg-surface rounded-xl shadow-sm border border-outline-variant/30 overflow-hidden group">
                     <div class="h-[250px] overflow-hidden relative">
-                        <img alt="" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" data-alt="An energetic, dark-mode mockup of a fitness center website. The design is bold, utilizing high-contrast neon accents against a black background to evoke power and intensity. Dynamic imagery of athletes working out dominates the hero section. Typography is large, uppercase, and aggressive, suiting a modern, high-performance gym brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtS_LWq6H3LpzZPPLH5KZP1cT6_nSwA5Wr-ZXumhfKKji_FP63L_hUmszzY0ndLBDZLs-olNxybYIkXDInZyVJso9TcT0LyEWAYuXB08VCk1HUsKHDYI_24DeHMUViKJveWDC_cCylqBFui_0fd9JIriwWvfWQJef2Jy1HVVcoW4ka54LtBnQP53cXtKfNPcKlrA4602nHqCOUw9nwW_eXqfY1m7GNGiNx-zDHBJyswjFBuPe_Z95m8qJdwOMo9lN4OXTsKthJK3s">
+                        <img loading="lazy" decoding="async" alt="" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" data-alt="An energetic, dark-mode mockup of a fitness center website. The design is bold, utilizing high-contrast neon accents against a black background to evoke power and intensity. Dynamic imagery of athletes working out dominates the hero section. Typography is large, uppercase, and aggressive, suiting a modern, high-performance gym brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtS_LWq6H3LpzZPPLH5KZP1cT6_nSwA5Wr-ZXumhfKKji_FP63L_hUmszzY0ndLBDZLs-olNxybYIkXDInZyVJso9TcT0LyEWAYuXB08VCk1HUsKHDYI_24DeHMUViKJveWDC_cCylqBFui_0fd9JIriwWvfWQJef2Jy1HVVcoW4ka54LtBnQP53cXtKfNPcKlrA4602nHqCOUw9nwW_eXqfY1m7GNGiNx-zDHBJyswjFBuPe_Z95m8qJdwOMo9lN4OXTsKthJK3s">
                         <div class="absolute top-4 left-4 bg-surface/90 backdrop-blur-sm px-3 py-1 rounded-full border border-outline-variant/50 flex items-center gap-1">
                             <span class="w-2 h-2 rounded-full bg-error"></span>
                             <span class="text-label-sm font-label-sm text-on-surface">Sports</span>
@@ -430,7 +330,7 @@
 
                 <div aria-hidden="true" class="mr-6 w-[300px] md:w-[400px] flex-shrink-0 bg-surface rounded-xl shadow-sm border border-outline-variant/30 overflow-hidden group">
                     <div class="h-[250px] overflow-hidden relative">
-                        <img alt="" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" data-alt="A highly professional, minimalist mockup of a Corporate SaaS platform website. The design is very clean, utilizing ample white space, a structured grid layout, and a corporate blue color palette. Abstract, modern vector graphics or subtle gradients are used to illustrate technology. The UI feels trustworthy, scalable, and tailored for B2B enterprise clients." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAou19wEC305cZDXHdM7sAvZvXZ4VTAS-OdFDRzNhpX6m9isXl3r9Y9OqK9stnZYByLHRcVsP6ouB5JEZIufpYBfEX5Ug5PKgqvbhQR0OPHhemlF8zEbQ3Z_fQ3cW5KJpWWJLH4diO99K-lhPxKSzjlJzGkKzxlPpn81Xdr3W_ZnboqZ9jqIaPcP_hY9wux6f7b7tDBHquFX8Wj-XJlwKyFn4_m5H25OPRjAoZBR4y1DgwkpioZFeK9hPaicTJ5Kvji4II_-S6DmpY">
+                        <img loading="lazy" decoding="async" alt="" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" data-alt="A highly professional, minimalist mockup of a Corporate SaaS platform website. The design is very clean, utilizing ample white space, a structured grid layout, and a corporate blue color palette. Abstract, modern vector graphics or subtle gradients are used to illustrate technology. The UI feels trustworthy, scalable, and tailored for B2B enterprise clients." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAou19wEC305cZDXHdM7sAvZvXZ4VTAS-OdFDRzNhpX6m9isXl3r9Y9OqK9stnZYByLHRcVsP6ouB5JEZIufpYBfEX5Ug5PKgqvbhQR0OPHhemlF8zEbQ3Z_fQ3cW5KJpWWJLH4diO99K-lhPxKSzjlJzGkKzxlPpn81Xdr3W_ZnboqZ9jqIaPcP_hY9wux6f7b7tDBHquFX8Wj-XJlwKyFn4_m5H25OPRjAoZBR4y1DgwkpioZFeK9hPaicTJ5Kvji4II_-S6DmpY">
                         <div class="absolute top-4 left-4 bg-surface/90 backdrop-blur-sm px-3 py-1 rounded-full border border-outline-variant/50 flex items-center gap-1">
                             <span class="w-2 h-2 rounded-full bg-primary-container"></span>
                             <span class="text-label-sm font-label-sm text-on-surface">Technology</span>
@@ -442,6 +342,7 @@
                     </div>
                 </div>
             </div>
+</div>
         </div>
     </section>
 
@@ -490,7 +391,7 @@
 <footer class="aura-footer w-full mt-auto">
         <div class="aura-footer-inner">
             <div>
-                <a href="index-en.html" aria-label="GabuMza Web Studio"><img src="logo.png" alt="GabuMza Web Studio" loading="lazy" decoding="async"></a>
+                <a href="index-en.html" aria-label="GabuMza Web Studio"><img src="logo.webp" width="480" height="320" alt="GabuMza Web Studio" loading="lazy" decoding="async"></a>
                 <p>We build websites for businesses and personal brands.</p>
             </div>
             <nav aria-label="Footer">
@@ -507,6 +408,6 @@
             </button>
         </div>
     </footer>
-    <script src="assets/aura.js"></script>
+    <script src="assets/aura.js" defer></script>
 </body>
 </html>

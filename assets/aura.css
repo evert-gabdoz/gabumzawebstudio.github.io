@@ -13,83 +13,19 @@
     --au-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
-@property --au-a {
-    syntax: '<angle>';
-    inherits: false;
-    initial-value: 0deg;
+/* ---------- Fuente propia ---------- */
+@font-face {
+    font-family: 'Manrope';
+    src: url('fonts/manrope.woff2') format('woff2');
+    font-weight: 200 800;
+    font-display: swap;
 }
-
-/* ---------- Fondo aurora ---------- */
-.aura-bg {
-    position: fixed;
-    inset: 0;
-    z-index: -1;
-    overflow: hidden;
-    pointer-events: none;
-}
-.aura-bg i {
-    position: absolute;
-    border-radius: 50%;
-    will-change: transform;
-}
-.aura-bg i:nth-child(1) {
-    width: 56vmax; height: 56vmax; left: -18vmax; top: -22vmax;
-    background: radial-gradient(circle, rgba(255, 122, 33, 0.34), transparent 66%);
-    animation: au-drift-a 26s ease-in-out infinite alternate;
-}
-.aura-bg i:nth-child(2) {
-    width: 50vmax; height: 50vmax; right: -20vmax; top: 6vh;
-    background: radial-gradient(circle, rgba(124, 107, 255, 0.22), transparent 66%);
-    animation: au-drift-b 34s ease-in-out infinite alternate;
-}
-.aura-bg i:nth-child(3) {
-    width: 46vmax; height: 46vmax; left: 18vw; bottom: -26vmax;
-    background: radial-gradient(circle, rgba(255, 90, 122, 0.2), transparent 66%);
-    animation: au-drift-c 30s ease-in-out infinite alternate;
-}
-.aura-bg b {
-    position: absolute;
-    left: 0; top: 0;
-    width: 520px; height: 520px;
-    margin: -260px 0 0 -260px;
-    border-radius: 50%;
-    background: radial-gradient(circle, rgba(255, 122, 33, 0.16), transparent 62%);
-    opacity: 0;
-    transition: opacity 0.6s;
-    will-change: transform;
-}
-.aura-bg.has-cursor b { opacity: 1; }
-.aura-bg::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background-image: radial-gradient(rgba(15, 23, 42, 0.09) 1px, transparent 1.3px);
-    background-size: 28px 28px;
-    -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 0, transparent 75%);
-    mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 0, transparent 75%);
-}
-@keyframes au-drift-a { to { transform: translate3d(14vmax, 10vmax, 0) scale(1.12); } }
-@keyframes au-drift-b { to { transform: translate3d(-12vmax, 14vmax, 0) scale(0.92); } }
-@keyframes au-drift-c { to { transform: translate3d(-16vmax, -8vmax, 0) scale(1.08); } }
-
-/* ---------- Barra de progreso ---------- */
-.aura-progress {
-    position: fixed;
-    top: 0; left: 0;
-    width: 100%; height: 3px;
-    z-index: 70;
-    pointer-events: none;
-    transform-origin: 0 50%;
-    transform: scaleX(var(--p, 0));
-    background: linear-gradient(90deg, var(--au-orange), var(--au-coral), var(--au-violet));
-    box-shadow: 0 0 12px rgba(255, 122, 33, 0.55);
-}
-
+/* ---------- Iconos (SVG dentro del HTML) ---------- */
+:where(.material-symbols-outlined) { display: inline-block; width: 1em; height: 1em; font-size: 24px; line-height: 1; vertical-align: middle; flex: none; }
+.material-symbols-outlined svg { display: block; width: 1em; height: 1em; }
 /* ---------- Cabecera de vidrio ---------- */
 .aura-head {
-    background: rgba(255, 255, 255, 0.72) !important;
-    -webkit-backdrop-filter: saturate(1.5) blur(16px);
-    backdrop-filter: saturate(1.5) blur(16px);
+    background: rgba(255, 255, 255, 0.97) !important;
     transition: background 0.4s, box-shadow 0.4s, border-color 0.4s;
 }
 .aura-head::after {
@@ -103,7 +39,7 @@
     pointer-events: none;
 }
 .aura-head.is-scrolled {
-    background: rgba(255, 255, 255, 0.88) !important;
+    background: #fff !important;
     box-shadow: 0 10px 34px -14px rgba(255, 122, 33, 0.35);
 }
 .aura-head.is-scrolled::after { opacity: 1; }
@@ -124,60 +60,7 @@
 }
 .aura-link:not(.border-b-2):hover::after { transform: scaleX(1); }
 
-/* ---------- Titulares: palabra por palabra ---------- */
-.aw {
-    display: inline-block;
-    overflow: hidden;
-    vertical-align: top;
-    padding-bottom: 0.14em;
-    margin-bottom: -0.14em;
-}
-.awi { display: inline-block; }
-html.js .awi {
-    transform: translateY(112%);
-    opacity: 0;
-    filter: blur(6px);
-    animation: au-word 0.95s var(--au-ease) forwards;
-    animation-delay: calc(var(--i, 0) * 70ms + 140ms);
-}
-@keyframes au-word {
-    to { transform: none; opacity: 1; filter: none; }
-}
-.awi.aura-grad {
-    background: linear-gradient(100deg, #ff7a21 0%, #ff5a7a 42%, #ff7a21 70%, #ffa04d 100%);
-    background-size: 220% 100%;
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-    -webkit-text-fill-color: transparent;
-}
-html.js .awi.aura-grad {
-    animation:
-        au-word 0.95s var(--au-ease) forwards,
-        au-sheen 6s linear 1.2s infinite;
-    animation-delay: calc(var(--i, 0) * 70ms + 140ms), 1.2s;
-}
-@keyframes au-sheen {
-    from { background-position: 0% 0; }
-    to { background-position: -220% 0; }
-}
-
-/* ---------- Entradas al hacer scroll ---------- */
-html.js [data-aura] {
-    opacity: 0;
-    transition:
-        opacity 0.9s var(--au-ease),
-        transform 0.9s var(--au-ease),
-        filter 0.9s var(--au-ease);
-    transition-delay: var(--d, 0ms);
-}
-html.js [data-aura="rise"] { transform: translateY(30px); }
-html.js [data-aura="scale"] { transform: translateY(18px) scale(0.95); }
-html.js [data-aura="left"] { transform: translateX(-44px); }
-html.js [data-aura="right"] { transform: translateX(44px); }
-html.js [data-aura="blur"] { transform: translateY(14px); filter: blur(10px); }
-html.js [data-aura].in { opacity: 1; transform: none; filter: none; }
-html.aura-fallback [data-aura] { opacity: 1 !important; transform: none !important; filter: none !important; }
+/* ---------- Titulares y entradas ---------- */
 
 /* ---------- Tarjetas con luz que sigue al cursor ---------- */
 .aura-card { position: relative; }
@@ -222,19 +105,14 @@ html.aura-fallback [data-aura] { opacity: 1 !important; transform: none !importa
 .aura-card:focus-within::before,
 .aura-card:focus-within::after { opacity: 1; }
 
-/* Borde animado (conic) para la pieza principal de cada página */
+/* Borde de color en la tarjeta destacada */
 .aura-ring-box {
     border: 2px solid transparent !important;
     background:
         linear-gradient(#fff, #fff) padding-box,
         linear-gradient(135deg, var(--au-orange), var(--au-coral), var(--au-violet)) border-box !important;
-    background:
-        linear-gradient(#fff, #fff) padding-box,
-        conic-gradient(from var(--au-a, 0deg), var(--au-orange), var(--au-coral), var(--au-violet), #ffd2b0, var(--au-orange)) border-box !important;
-    animation: au-spin 7s linear infinite;
-    box-shadow: 0 30px 60px -28px rgba(255, 122, 33, 0.55) !important;
+    box-shadow: 0 24px 48px -28px rgba(255, 122, 33, 0.55) !important;
 }
-@keyframes au-spin { to { --au-a: 360deg; } }
 
 /* ---------- Botones ---------- */
 .aura-btn { position: relative; overflow: hidden; isolation: isolate; }
@@ -252,59 +130,8 @@ html.aura-fallback [data-aura] { opacity: 1 !important; transform: none !importa
 .aura-btn:hover::after { left: 130%; }
 .aura-glow { box-shadow: 0 12px 34px -10px rgba(255, 122, 33, 0.65), 0 0 0 0 rgba(255, 122, 33, 0.35); }
 .aura-glow:hover { box-shadow: 0 16px 44px -10px rgba(255, 122, 33, 0.85), 0 0 0 6px rgba(255, 122, 33, 0.12); }
-.aura-pulse { animation: au-pulse 2.8s ease-out infinite; }
-@keyframes au-pulse {
-    0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5); }
-    70% { box-shadow: 0 0 0 14px rgba(37, 211, 102, 0); }
-    100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
-}
 .aura-btn, .aura-btn:focus-visible { transition-property: transform, box-shadow, background-color, color, border-color; }
 :focus-visible { outline: 2px solid var(--au-orange); outline-offset: 3px; }
-
-/* ---------- Inicio: hero ---------- */
-.aura-halo {
-    position: absolute;
-    inset: -8% -6%;
-    border-radius: 3rem;
-    background: conic-gradient(from var(--au-a, 0deg), rgba(255, 122, 33, 0.55), rgba(255, 90, 122, 0.4), rgba(124, 107, 255, 0.45), rgba(255, 122, 33, 0.55));
-    filter: blur(46px);
-    opacity: 0.55;
-    animation: au-spin 14s linear infinite, au-breathe 6s ease-in-out infinite;
-    pointer-events: none;
-    z-index: -1;
-}
-@keyframes au-breathe {
-    0%, 100% { transform: scale(0.94); opacity: 0.42; }
-    50% { transform: scale(1.04); opacity: 0.68; }
-}
-.aura-ring-path {
-    stroke-dasharray: 99 100;
-    stroke-dashoffset: 99;
-    animation: au-draw 1.6s var(--au-ease) 0.9s forwards;
-}
-@keyframes au-draw { to { stroke-dashoffset: 0; } }
-.aura-fill {
-    transform-origin: left;
-    animation: au-fill 1.3s var(--au-ease) both;
-    animation-delay: calc(1.1s + var(--i, 0) * 160ms);
-}
-@keyframes au-fill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
-.aura-bar {
-    transform-origin: bottom;
-    animation: au-grow 1s var(--au-ease) both;
-    animation-delay: calc(1s + var(--i, 0) * 90ms);
-}
-@keyframes au-grow { from { transform: scaleY(0); } to { transform: scaleY(1); } }
-.aura-shimmer { position: relative; overflow: hidden; }
-.aura-shimmer::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(100deg, transparent 20%, rgba(255, 255, 255, 0.7) 50%, transparent 80%);
-    transform: translateX(-100%);
-    animation: au-shimmer 3.6s ease-in-out infinite;
-}
-@keyframes au-shimmer { 60%, 100% { transform: translateX(100%); } }
 
 /* ---------- Carrusel de diseños ---------- */
 .aura-rail {
@@ -424,8 +251,6 @@ html.aura-fallback [data-aura] { opacity: 1 !important; transform: none !importa
     padding: 0.3rem 0.8rem;
     border-radius: 999px;
     background: rgba(15, 23, 42, 0.72);
-    -webkit-backdrop-filter: blur(8px);
-    backdrop-filter: blur(8px);
     color: #fff;
     font-size: 0.72rem;
     font-weight: 600;
@@ -444,7 +269,6 @@ html.aura-fallback [data-aura] { opacity: 1 !important; transform: none !importa
     z-index: 5;
     flex: 0 0 clamp(108px, 29%, 196px);
     margin: 0 0 0 -8%;
-    animation: au-bob 7s ease-in-out infinite;
 }
 /* marco: borde metálico, biseles delgados y botones laterales */
 .ph-frame {
@@ -486,7 +310,6 @@ html.aura-fallback [data-aura] { opacity: 1 !important; transform: none !importa
 .pr-phone-screen img.is-broken { visibility: hidden; }
 .ph-home { display: flex; justify-content: center; align-items: center; height: 6.5cqw; background: #05070a; }
 .ph-home i { width: 34%; height: 1.3cqw; border-radius: 99px; background: #cbd5e1; }
-@keyframes au-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
 .pr-tabs {
     position: absolute;
     left: clamp(0.9rem, 3vw, 2.2rem);
@@ -523,8 +346,6 @@ html.aura-fallback [data-aura] { opacity: 1 !important; transform: none !importa
     padding: clamp(1.4rem, 3vw, 2.2rem);
     border-radius: 1.5rem;
     background: rgba(255, 255, 255, 0.78);
-    -webkit-backdrop-filter: blur(14px);
-    backdrop-filter: blur(14px);
     border: 1px solid rgba(15, 23, 42, 0.08);
     box-shadow: 0 24px 60px -34px rgba(15, 23, 42, 0.35);
 }
@@ -652,15 +473,9 @@ main form textarea:focus {
 
 /* ---------- Accesibilidad de movimiento ---------- */
 @media (prefers-reduced-motion: reduce) {
-    .aura-bg i, .aura-halo, .aura-ring-box, .pr-phone, .aura-pulse, .aura-shimmer::after,
-    html.js .awi.aura-grad { animation: none !important; }
-    html.js .awi { transform: none; opacity: 1; filter: none; animation: none; }
-    html.js [data-aura] { opacity: 1; transform: none; filter: none; transition: none; }
-    .aura-ring-path, .aura-fill, .aura-bar { animation: none; stroke-dashoffset: 0; transform: none; }
-    .aura-progress { display: none; }
+    .aura-in { transition: none !important; }
 }
 @media (max-width: 640px) {
-    .aura-bg b { display: none; }
     .pr-tab { padding: 0.35rem 0.75rem; font-size: 0.76rem; }
 }
 @media (hover: none) {
@@ -683,8 +498,6 @@ main form textarea:focus {
     padding: 1.4rem;
     border-radius: 1.4rem;
     background: rgba(255, 255, 255, 0.82);
-    -webkit-backdrop-filter: blur(12px);
-    backdrop-filter: blur(12px);
     border: 1px solid rgba(15, 23, 42, 0.08);
     box-shadow: 0 22px 50px -34px rgba(15, 23, 42, 0.4);
 }
@@ -767,12 +580,11 @@ main form textarea:focus {
 .dg-stack i:nth-child(3) { width: 80%; animation-delay: 0.8s; }
 .dg-stack i:nth-child(4) { width: 60%; animation-delay: 1.2s; }
 @keyframes dg-block { 0%, 55%, 100% { opacity: 0.55; transform: translateX(0); } 15%, 40% { opacity: 1; transform: translateX(0.35rem); } }
-.dg-scan { position: absolute; left: 12%; right: 12%; height: 2px; background: linear-gradient(90deg, transparent, #ff7a21, transparent); box-shadow: 0 0 12px rgba(255, 122, 33, 0.8); animation: dg-scan 5s ease-in-out infinite; }
-@keyframes dg-scan { 0%, 100% { top: 14%; } 50% { top: 84%; } }
+.dg-scan { position: absolute; top: 14%; left: 12%; right: 12%; height: 2px; background: linear-gradient(90deg, transparent, #ff7a21, transparent); box-shadow: 0 0 12px rgba(255, 122, 33, 0.8); animation: dg-scan 5s ease-in-out infinite; }
+@keyframes dg-scan { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(6.6rem); } }
 /* estilo */
 .dg-style { display: flex; align-items: center; gap: 0.9rem; }
-.dg-swatch { width: 4.4rem; height: 5.4rem; border-radius: 1rem; background: linear-gradient(150deg, #ff7a21, #ff5a7a 60%, #7c6bff); box-shadow: 0 16px 30px -16px rgba(124, 107, 255, 0.7); animation: dg-hue 9s linear infinite; }
-@keyframes dg-hue { to { filter: hue-rotate(360deg); } }
+.dg-swatch { width: 4.4rem; height: 5.4rem; border-radius: 1rem; background: linear-gradient(150deg, #ff7a21, #ff5a7a 60%, #7c6bff); box-shadow: 0 16px 30px -16px rgba(124, 107, 255, 0.7); }
 .dg-dots { display: grid; gap: 0.5rem; }
 .dg-dots i { display: block; width: 1.1rem; height: 1.1rem; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 0 1px #cbd5e1; }
 .dg-dots i:nth-child(1) { background: #ff7a21; }
@@ -825,3 +637,71 @@ main form textarea:focus {
 }
 
 .pr-stage--single { padding-bottom: clamp(0.9rem, 3vw, 2.2rem); }
+
+.dg-card.is-off *, .dg-card.is-off *::before, .dg-card.is-off *::after { animation-play-state: paused !important; }
+
+/* Logo legible en celular (el archivo trae mucho margen alrededor) */
+@media (max-width: 1023px) { .aura-head a img { transform: scale(1.8); transform-origin: left center; } }
+/* Mientras llegan las imágenes del carrusel se ve un degradado en lugar del texto alternativo */
+.aura-rail img { color: transparent; background: linear-gradient(135deg, #ffe4d1, #e6e2ff); }
+
+/* ========== Movimiento: solo transform y opacity, sin filtros ni desenfoques ========== */
+/* Aurora de fondo */
+.aura-bg { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.aura-bg i { position: absolute; border-radius: 50%; width: 62vmax; height: 62vmax; }
+.aura-bg i:nth-child(1) { left: -22vmax; top: -26vmax; background: radial-gradient(closest-side, rgba(255,122,33,.34), transparent); animation: au-drift-a 14s ease-in-out infinite alternate; }
+.aura-bg i:nth-child(2) { right: -26vmax; top: 2vh; background: radial-gradient(closest-side, rgba(124,107,255,.25), transparent); animation: au-drift-b 18s ease-in-out infinite alternate; }
+.aura-bg i:nth-child(3) { left: 14vw; bottom: -32vmax; background: radial-gradient(closest-side, rgba(255,90,122,.22), transparent); animation: au-drift-c 16s ease-in-out infinite alternate; }
+.aura-bg b { position: absolute; left: -240px; top: -240px; width: 480px; height: 480px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,122,33,.17), transparent); opacity: 0; transition: opacity .4s; }
+.aura-bg.has-cursor b { opacity: 1; }
+@keyframes au-drift-a { to { transform: translate3d(18vmax, 12vmax, 0) scale(1.15); } }
+@keyframes au-drift-b { to { transform: translate3d(-16vmax, 18vmax, 0) scale(.88); } }
+@keyframes au-drift-c { to { transform: translate3d(-18vmax, -10vmax, 0) scale(1.12); } }
+.aura-progress { position: fixed; top: 0; left: 0; width: 100%; height: 3px; z-index: 70; pointer-events: none; transform-origin: 0 50%; transform: scaleX(0); background: linear-gradient(90deg, #ff7a21, #ff5a7a, #7c6bff); }
+
+/* Titulares palabra por palabra (ya vienen separados en el HTML) */
+.aw { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .14em; margin-bottom: -.14em; }
+.awi { display: inline-block; animation: au-word .55s var(--au-ease) calc(var(--i, 0) * 45ms) both; }
+@keyframes au-word { from { transform: translateY(105%); } }
+.awi.aura-grad { background: linear-gradient(100deg, #ff7a21 0%, #ff5a7a 42%, #ff7a21 70%, #ffa04d 100%); background-size: 220% 100%; -webkit-background-clip: text; background-clip: text; color: transparent;
+    animation: au-word .55s var(--au-ease) calc(var(--i, 0) * 45ms) both, au-sheen 6s linear 1s infinite; }
+@keyframes au-sheen { to { background-position: -220% 0; } }
+main h1 ~ * { animation: au-rise .55s var(--au-ease) .2s both; }
+main h1 ~ * ~ * { animation-delay: .3s; }
+main h1 ~ * ~ * ~ * { animation-delay: .4s; }
+@keyframes au-rise { from { opacity: 0; translate: 0 18px; } }
+
+/* Variantes de entrada al hacer scroll */
+.aura-in { transition: opacity .55s var(--au-ease) var(--d, 0ms), transform .55s var(--au-ease) var(--d, 0ms) !important; }
+.aura-wait { transform: translateY(34px); }
+.aura-wait.v-scale { transform: translateY(20px) scale(.92); }
+.aura-wait.v-left { transform: translateX(-46px); }
+.aura-wait.v-right { transform: translateX(46px); }
+
+/* Botones: latido de WhatsApp y destacado de la tarjeta popular */
+.aura-pulse { position: relative; }
+.aura-pulse::before { content: ""; position: absolute; inset: 0; border-radius: inherit; border: 2px solid rgba(37,211,102,.75); animation: au-ping 2.4s ease-out infinite; pointer-events: none; }
+@keyframes au-ping { from { transform: scale(1); opacity: .9; } 70%, 100% { transform: scale(1.18, 1.55); opacity: 0; } }
+.aura-ring-box::after { content: ""; position: absolute; inset: -3px; border-radius: inherit; box-shadow: 0 0 34px 4px rgba(255,122,33,.45); opacity: .2; pointer-events: none; animation: au-glow 2.8s ease-in-out infinite; }
+@keyframes au-glow { 50% { opacity: 1; } }
+
+/* Carrusel continuo */
+.aura-rail { overflow: hidden !important; touch-action: pan-y; cursor: grab; }
+.aura-track { display: flex; width: max-content; animation: au-marquee 36s linear infinite; }
+@keyframes au-marquee { to { transform: translate3d(-50%, 0, 0); } }
+@media (hover: hover) { .aura-rail:hover .aura-track { animation-play-state: paused; } }
+.aura-rail.is-off .aura-track { animation-play-state: paused; }
+
+/* Páginas realizadas y tarjetas de diseño */
+.pr-phone { animation: au-bob 6s ease-in-out infinite; }
+@keyframes au-bob { 50% { transform: translateY(-11px); } }
+.pr-stage.is-off .pr-phone { animation-play-state: paused; }
+.dg-swatch { background-size: 100% 300% !important; background-image: linear-gradient(180deg, #ff7a21, #ff5a7a, #7c6bff, #10b981, #ff7a21) !important; animation: au-swatch 8s linear infinite; }
+@keyframes au-swatch { to { background-position: 0 150%; } }
+
+@media (prefers-reduced-motion: reduce) {
+    .aura-bg i, .awi, .awi.aura-grad, main h1 ~ *, .aura-pulse::before, .aura-ring-box::after, .pr-phone, .dg-swatch { animation: none !important; }
+    .aura-track { animation: none; }
+    .aura-rail { overflow-x: auto !important; }
+    .aura-progress { display: none; }
+}

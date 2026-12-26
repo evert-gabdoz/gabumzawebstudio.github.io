@@ -4,124 +4,8 @@
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
 <title>GabuMza Studio - Services</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
-<script id="tailwind-config">
-    tailwind.config = {
-        darkMode: "class",
-        theme: {
-            extend: {
-                colors: {
-                    "surface-container": "#eceef0",
-                    "on-error-container": "#93000a",
-                    "on-secondary-container": "#5c647a",
-                    "tertiary-fixed-dim": "#b7c8e1",
-                    "on-surface": "#191c1e",
-                    "error-container": "#ffdad6",
-                    "secondary": "#565e74",
-                    "on-tertiary-fixed-variant": "#38485d",
-                    "on-tertiary-fixed": "#0b1c30",
-                    "surface-container-high": "#e6e8ea",
-                    "surface-bright": "#f7f9fb",
-                    "primary-fixed": "#ffdbca",
-                    "on-secondary-fixed": "#131b2e",
-                    "surface-tint": "#9d4400",
-                    "inverse-on-surface": "#eff1f3",
-                    "tertiary-fixed": "#d3e4fe",
-                    "primary-container": "#ff7a21",
-                    "primary-fixed-dim": "#ffb690",
-                    "on-secondary": "#ffffff",
-                    "on-background": "#191c1e",
-                    "surface-container-lowest": "#ffffff",
-                    "inverse-surface": "#2d3133",
-                    "on-primary": "#ffffff",
-                    "on-error": "#ffffff",
-                    "outline": "#8c7265",
-                    "on-primary-container": "#5f2600",
-                    "secondary-fixed": "#dae2fd",
-                    "inverse-primary": "#ffb690",
-                    "surface-container-highest": "#e0e3e5",
-                    "surface-variant": "#e0e3e5",
-                    "outline-variant": "#e0c0b1",
-                    "background": "#f7f9fb",
-                    "on-secondary-fixed-variant": "#3f465c",
-                    "on-primary-fixed-variant": "#783200",
-                    "surface": "#f7f9fb",
-                    "on-surface-variant": "#584237",
-                    "tertiary-container": "#92a2ba",
-                    "secondary-container": "#dae2fd",
-                    "error": "#ba1a1a",
-                    "surface-dim": "#d8dadc",
-                    "surface-container-low": "#f2f4f6",
-                    "tertiary": "#505f76",
-                    "on-tertiary": "#ffffff",
-                    "on-primary-fixed": "#331100",
-                    "secondary-fixed-dim": "#bec6e0",
-                    "on-tertiary-container": "#29384d",
-                    "primary": "#9d4400"
-                },
-                borderRadius: {
-                    "DEFAULT": "0.25rem",
-                    "lg": "0.5rem",
-                    "xl": "0.75rem",
-                    "full": "9999px"
-                },
-                spacing: {
-                    "stack-sm": "8px",
-                    "stack-md": "16px",
-                    "stack-lg": "32px",
-                    "section-padding": "80px",
-                    "gutter": "24px",
-                    "container-max": "1280px"
-                },
-                fontFamily: {
-                    "headline-xl": ["Manrope"],
-                    "headline-md": ["Manrope"],
-                    "headline-lg": ["Manrope"],
-                    "label-sm": ["Manrope"],
-                    "body-md": ["Manrope"],
-                    "body-lg": ["Manrope"]
-                },
-                fontSize: {
-                    "headline-xl": ["72px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800" }],
-                    "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "700" }],
-                    "headline-lg": ["48px", { "lineHeight": "1.2", "fontWeight": "700" }],
-                    "label-sm": ["14px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
-                    "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
-                    "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }]
-                },
-                keyframes: {
-                    float: {
-                        '0%, 100%': { transform: 'translateY(0)' },
-                        '50%': { transform: 'translateY(-10px)' },
-                    },
-                    pulseLight: {
-                        '0%, 100%': { opacity: 1 },
-                        '50%': { opacity: 0.6 },
-                    },
-                    scrollDown: {
-                        '0%': { transform: 'translateY(0)' },
-                        '100%': { transform: 'translateY(calc(-100% + 400px))' },
-                    },
-                    toggleResponsive: {
-                        '0%, 45%': { width: '80%' },
-                        '50%, 95%': { width: '40%' },
-                        '100%': { width: '80%' },
-                    }
-                },
-                animation: {
-                    'float-slow': 'float 4s ease-in-out infinite',
-                    'float-medium': 'float 3s ease-in-out infinite',
-                    'float-fast': 'float 2s ease-in-out infinite',
-                    'pulse-slow': 'pulseLight 3s ease-in-out infinite',
-                    'scroll-loop': 'scrollDown 8s linear infinite alternate',
-                    'responsive-toggle': 'toggleResponsive 10s ease-in-out infinite',
-                }
-            }
-        }
-    }
-</script>
+<link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/css/servicios-en.css">
 <style>
     .material-symbols-outlined {
         font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
@@ -179,7 +63,6 @@
     <meta name="theme-color" content="#ff7a21">
     <meta name="description" content="Landing pages and professional websites for businesses and personal brands. Mobile-friendly design and a structure built to win clients.">
     <link rel="stylesheet" href="assets/aura.css">
-    <script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__auraOK)document.documentElement.classList.add('aura-fallback')},3500);</script>
 </head>
 <body class="bg-background text-on-surface font-body-md antialiased selection:bg-primary-container selection:text-on-primary-container min-h-screen flex flex-col">
 
@@ -188,7 +71,7 @@
     <div class="flex justify-between items-center w-full px-gutter max-w-container-max mx-auto h-24">
         <!-- Brand Logo -->
         <a href="index-en.html" class="flex items-center">
-            <img src="logo_en.png" alt="GabuMza Studio Logo"
+            <img src="logo_en.webp" width="480" height="320" alt="GabuMza Studio Logo"
                 class="h-12 lg:h-[84px] lg:scale-[1.7] origin-left w-auto object-contain transition-all duration-300">
         </a>
         <!-- Desktop Navigation Links -->
@@ -227,7 +110,7 @@
 <div id="mobile-menu" class="fixed inset-0 z-50 bg-white/95 backdrop-blur-lg translate-x-full transition-transform duration-300 ease-in-out flex flex-col p-8 lg:hidden overflow-y-auto">
     <div class="flex justify-between items-center mb-12">
         <a href="index-en.html" class="flex items-center">
-            <img src="logo_en.png" alt="GabuMza Studio Logo" class="h-12 w-auto object-contain">
+            <img src="logo_en.webp" width="480" height="320" alt="GabuMza Studio Logo" class="h-12 w-auto object-contain">
         </a>
         <button onclick="toggleMobileMenu()" class="text-slate-900 p-2 focus:outline-none">
             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -276,16 +159,14 @@
     <!-- Hero Section -->
     <section class="py-section-padding lg:py-[120px] flex flex-col lg:flex-row items-center gap-stack-lg lg:gap-[64px]">
         <div class="flex-1 space-y-stack-md z-10">
-            <h1 class="font-headline-xl text-headline-xl text-on-surface text-balance">
-                We build modern, fast websites focused on turning visitors into clients.
-            </h1>
+            <h1 class="font-headline-xl text-headline-xl text-on-surface text-balance"> <span class="aw"><span class="awi" style="--i:0">We</span></span> <span class="aw"><span class="awi" style="--i:1">build</span></span> <span class="aw"><span class="awi" style="--i:2">modern,</span></span> <span class="aw"><span class="awi" style="--i:3">fast</span></span> <span class="aw"><span class="awi" style="--i:4">websites</span></span> <span class="aw"><span class="awi" style="--i:5">focused</span></span> <span class="aw"><span class="awi" style="--i:6">on</span></span> <span class="aw"><span class="awi" style="--i:7">turning</span></span> <span class="aw"><span class="awi" style="--i:8">visitors</span></span> <span class="aw"><span class="awi" style="--i:9">into</span></span> <span class="aw"><span class="awi" style="--i:10">clients.</span></span> </h1>
             <p class="font-body-lg text-body-lg text-secondary max-w-2xl text-pretty">
                 Every project is designed to deliver a clean, functional online presence tailored to your business needs. We work with modern designs, clear navigation, and mobile-optimized structure.
             </p>
             <div class="pt-stack-sm">
                 <button onclick="window.open('https://wa.me/50763160922?text=Buenas%2C%20encontr%C3%A9%20su%20agencia%20y%20me%20interesa%20una%20p%C3%A1gina%20web%20para%20mi%20negocio.', '_blank')" class="inline-flex items-center gap-2 bg-primary-container text-on-secondary px-8 py-4 rounded-full font-label-sm hover:bg-opacity-90 transition-all shadow-md hover:shadow-lg transform hover:-translate-y-0.5 cursor-pointer">
                     <span>Request my website</span>
-                    <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                    <span class="material-symbols-outlined text-sm"><svg viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M686-450H160v-60h526L438-758l42-42 320 320-320 320-42-42 248-248Z"/></svg></span>
                 </button>
             </div>
         </div>
@@ -451,7 +332,7 @@
     <section class="py-section-padding flex flex-col lg:flex-row items-center gap-stack-lg lg:gap-[80px]">
         <div class="flex-1 space-y-stack-md order-2 lg:order-1">
             <div class="inline-flex items-center px-3 py-1 rounded-full bg-surface-container-highest text-on-surface font-label-sm mb-2 border border-outline-variant/50">
-                <span class="material-symbols-outlined text-sm mr-1">schedule</span>
+                <span class="material-symbols-outlined text-sm mr-1"><svg viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="m627-287 45-45-159-160v-201h-60v225l174 181ZM480-80q-82 0-155-31.5t-127.5-86Q143-252 111.5-325T80-480q0-82 31.5-155t86-127.5Q252-817 325-848.5T480-880q82 0 155 31.5t127.5 86Q817-708 848.5-635T880-480q0 82-31.5 155t-86 127.5Q708-143 635-111.5T480-80Zm0-400Zm0 340q140 0 240-100t100-240q0-140-100-240T480-820q-140 0-240 100T140-480q0 140 100 240t240 100Z"/></svg></span>
                 Coming Soon
             </div>
             <h2 class="font-headline-lg text-headline-lg text-on-surface text-on-surface-variant opacity-80">E-commerce</h2>
@@ -469,7 +350,7 @@
                 <div class="absolute inset-0 bg-primary-fixed-dim/5 mix-blend-multiply rounded-xl"></div>
                 <div class="product-card bg-surface rounded-xl p-3 shadow border border-outline-variant/20 space-y-3 relative z-10">
                     <div class="h-28 bg-surface-container-high rounded-lg w-full flex items-center justify-center">
-                        <span class="material-symbols-outlined text-outline-variant text-4xl">image</span>
+                        <span class="material-symbols-outlined text-outline-variant text-4xl"><svg viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M180-120q-24 0-42-18t-18-42v-600q0-24 18-42t42-18h600q24 0 42 18t18 42v600q0 24-18 42t-42 18H180Zm0-60h600v-600H180v600Zm56-97h489L578-473 446-302l-93-127-117 152Zm-56 97v-600 600Z"/></svg></span>
                     </div>
                     <div class="space-y-1.5 px-1">
                         <div class="h-3 bg-surface-container-highest rounded w-3/4"></div>
@@ -478,7 +359,7 @@
                 </div>
                 <div class="product-card bg-surface rounded-xl p-3 shadow border border-outline-variant/20 space-y-3 relative z-10 translate-y-4">
                     <div class="h-28 bg-surface-container-high rounded-lg w-full flex items-center justify-center">
-                        <span class="material-symbols-outlined text-outline-variant text-4xl">image</span>
+                        <span class="material-symbols-outlined text-outline-variant text-4xl"><svg viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M180-120q-24 0-42-18t-18-42v-600q0-24 18-42t42-18h600q24 0 42 18t18 42v600q0 24-18 42t-42 18H180Zm0-60h600v-600H180v600Zm56-97h489L578-473 446-302l-93-127-117 152Zm-56 97v-600 600Z"/></svg></span>
                     </div>
                     <div class="space-y-1.5 px-1">
                         <div class="h-3 bg-surface-container-highest rounded w-3/4"></div>
@@ -487,7 +368,7 @@
                 </div>
                 <div class="product-card bg-surface rounded-xl p-3 shadow border border-outline-variant/20 space-y-3 relative z-10 simulated-hover">
                     <div class="h-28 bg-surface-container-high rounded-lg w-full flex items-center justify-center">
-                        <span class="material-symbols-outlined text-outline-variant text-4xl">image</span>
+                        <span class="material-symbols-outlined text-outline-variant text-4xl"><svg viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M180-120q-24 0-42-18t-18-42v-600q0-24 18-42t42-18h600q24 0 42 18t18 42v600q0 24-18 42t-42 18H180Zm0-60h600v-600H180v600Zm56-97h489L578-473 446-302l-93-127-117 152Zm-56 97v-600 600Z"/></svg></span>
                     </div>
                     <div class="space-y-1.5 px-1">
                         <div class="h-3 bg-surface-container-highest rounded w-3/4"></div>
@@ -496,7 +377,7 @@
                 </div>
                 <div class="product-card bg-surface rounded-xl p-3 shadow border border-outline-variant/20 space-y-3 relative z-10 translate-y-4">
                     <div class="h-28 bg-surface-container-high rounded-lg w-full flex items-center justify-center">
-                        <span class="material-symbols-outlined text-outline-variant text-4xl">image</span>
+                        <span class="material-symbols-outlined text-outline-variant text-4xl"><svg viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M180-120q-24 0-42-18t-18-42v-600q0-24 18-42t42-18h600q24 0 42 18t18 42v600q0 24-18 42t-42 18H180Zm0-60h600v-600H180v600Zm56-97h489L578-473 446-302l-93-127-117 152Zm-56 97v-600 600Z"/></svg></span>
                     </div>
                     <div class="space-y-1.5 px-1">
                         <div class="h-3 bg-surface-container-highest rounded w-3/4"></div>
@@ -512,7 +393,7 @@
 <footer class="aura-footer w-full mt-auto">
         <div class="aura-footer-inner">
             <div>
-                <a href="index-en.html" aria-label="GabuMza Web Studio"><img src="logo.png" alt="GabuMza Web Studio" loading="lazy" decoding="async"></a>
+                <a href="index-en.html" aria-label="GabuMza Web Studio"><img src="logo.webp" width="480" height="320" alt="GabuMza Web Studio" loading="lazy" decoding="async"></a>
                 <p>We build websites for businesses and personal brands.</p>
             </div>
             <nav aria-label="Footer">
@@ -556,6 +437,6 @@
         }
     });
 </script>
-    <script src="assets/aura.js"></script>
+    <script src="assets/aura.js" defer></script>
 </body>
 </html>
